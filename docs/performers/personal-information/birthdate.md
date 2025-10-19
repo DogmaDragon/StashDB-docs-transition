@@ -9,20 +9,12 @@ Guidelines relating to the date of a performer's birth are listed below, roughly
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
----
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
 
-Each guideline starts with a blue callout box styled like this:
-
-!!! abstract ""
-
-    A single sentence containing a brief explanation.
-
-These short statements represent the official guideline itself. Changes to the language within the blue box require an [official approval process](LINKZ) for all confirmed guidelines.
-
-The write-ups below each blue box contain more detailed explanations of the guideline. They provide guidance on how to interpret, apply, and enforce the guideline. These are all approved (and usually written) by StashDB admins, but changes do not require an official approval process. The language here may be modified at any time to improve clarity or reflect changes in the codebase, shared consensus, moderation practices, etc.
-
-[Unconfirmed guidelines](LINKZ) will be marked with their own yellow callout box. While not officially approved, they reflect a well-established consensus and editors are still expected to follow and enforce them.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
-## 
+!!! info
+
+    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
