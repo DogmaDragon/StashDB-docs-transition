@@ -15,6 +15,26 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 ---
 
+## Disambiguating Shared Names
+
+#### Guideline
+
+{==
+
+**Performers who share the same primary name require disambiguation.**
+
+==}
+
+#### Explanation
+
+The disambiguation field is used when two or more performers would otherwise share the same primary name. When that happens, a unique descriptor should be added to each performer to help differentiate them from each other. 
+
+#### Guidance
+
+We usually try to avoid duplicating primary names, but sometimes it is unavoidable. If a performer has more than one alias that would be equally appropriate as their primary name, a unique name would be preferred to avoid a disambiguation. Please see [Preferred Names](../name/#preferred-names) for more guidance on choosing a performer's primary name.
+
+For help with choosing a unique descriptor to use as a disambiguation, please see [Disambiguation Formatting](#disambiguation-formatting).
+
 ## Disambiguating Single Names
 
 #### Guideline
@@ -33,11 +53,11 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 While we try to keep primary names unique, sometimes a single word name like `Jane` or `John` is unavoidable. Maybe they're best known as the single name, or maybe they've only ever used that single name. (Please see [Preferred Names](../name/#preferred-names) for guidance on choosing a performer's primary name.) Regardless, single-name performers must be disambiguated to avoid confusion. This is true even if there are no other performers currently known to share that name on StashDB or elsewhere.
 
-For help with choosing a disambiguation, please see [Disambiguation Formatting](#disambiguation-formatting).
-
 #### Guidance
 
 If you are adding a disambiguation to an existing single-name performer on StashDB, please make sure that the profile is not an ambiguous catch-all entry representing multiple performers. Each performer must be split out into their own profiles as necessary before a disambiguation may be added. Please see [Ambiguous Performers](/scenes/details/performers/#ambiguous-performers) for more details.
+
+For help with choosing a unique descriptor to use as a disambiguation, please see [Disambiguation Formatting](#disambiguation-formatting).
 
 ## Disambiguation Formatting
 
