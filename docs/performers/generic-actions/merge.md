@@ -17,16 +17,45 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 ## Merge Targets
 
-!!! abstract ""
+#### Guideline
 
-    Typically, click "Merge" on the entry with the performer name you'd like to keep.
+{==
 
-When merging, click the blue "Merge" button on the performer entry you would like to keep. This will be the "merge target." Best practice is to use the entry with the preferred primary name as your merge target when possible. In other words, please refrain from merging and renaming if one of the merged performer entries already has the preferred name. This may require merging an entry with more information into an entry with less, so be sure to include any potentially lost information in your merge submission.
+**Typically, click "Merge" on the entry with the performer name you'd like to keep.**
 
-## Set Performance Aliases
+==}
 
-!!! abstract ""
+#### Explanation
 
-    Usually leave box checked unless the merged name is identical to the merge target's name.
+When merging, click the blue "Merge" button on the performer entry you would like to keep. This will be the "merge target." The following page will allow you to select multiple performers to merge into the target performer.
 
-When merging performers, there is a checkbox that says, "Set performance aliases to old name." The performance alias is used to show what name the studio used for that performer on that particular scene at the time of release. When this box is checked, all scenes without a performance alias will fill this field with the pre-merge performer name. Typically, the box should only be unchecked (it's enabled by default) when a merged name is exactly the same as the merge target's name. We don't want StashDB to say "Jane Doe (credited as Jane Doe)" for example. This will sometimes require separating merges into two submissions: one with the box checked and one with it unchecked.
+Please avoid renaming the target performer in the same merge edit. In some cases, that could throw an error causing the merge to fail.
+
+#### Guidance
+
+Best practice is to use the entry with the preferred primary name as your merge target whenever possible. In other words, please refrain from merging and renaming if one of the merged performer entries already has the preferred name.
+
+This may require merging an entry with more information into an entry with less, so be sure to include any potentially lost information in your merge submission.
+
+
+## Update Performance Aliases
+
+#### Guideline
+
+{==
+
+**Usually leave box checked unless the merged name is identical to the merge target's name.**
+
+==}
+
+#### Explanation
+
+The "performance alias" (AKA "scene alias") is used to show what name the studio used for that performer on that particular scene at the time of release.
+
+When merging performers, there is a checkbox that says, "Update scene performance aliases on merged performers to old performer name." When this box is checked, all scenes without a performance alias will fill this field with the pre-merge performer name.
+
+#### Guidance
+
+Typically, the box should only be unchecked (it's enabled by default) when a merged name is exactly the same as the merge target's name. We don't want StashDB to say "Jane Doe (credited as Jane Doe)" for example.
+
+This will sometimes require separating merges into two submissions: one with the box checked and one with it unchecked. That way we don't add redundant scene aliases when merging identical performer names, but still preserve the scene aliases when merging different performer names.

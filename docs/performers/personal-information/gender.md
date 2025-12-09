@@ -17,8 +17,15 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 ## Performer Self-Identity
 
-{: .important }
+#### Guideline
+
+{==
+
 **In the case a performer's self-identity doesn't match how they present professionally, prefer their self-identity.**
+
+==}
+
+#### Explanation
 
 When a performer's gender identity differs from their professional designation, preference is given to their self-identity.
 
