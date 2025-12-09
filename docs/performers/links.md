@@ -21,10 +21,12 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 {==
 
-**Links to personal accounts of performers not associated to their professional career are disallowed.**
+**Links to personal accounts unrelated to a performer's adult career are not allowed.**
 
 ==}
 
 #### Explanation
 
-Links to a performer's personal accounts are disallowed unless they are explicitly tied to a professional account. The distinction of a personal account is one that has no association with their pornographic profession and may include personal details including but not limited to their real name. Links to escort service accounts, e.g., SexyJobs, is prohibited unless the performer has linked to them from their pronographic performer account.
+Links to a performer's personal accounts are not allowed unless they are explicitly tied to a professional account. An account is considered personal when it has no association with their pornographic work and may include private information of a sensitive nature (legal name, location, family, etc.)
+
+Links to escort service accounts (e.g., SexyJobs) are prohibited unless the performer has shared that link from an account representing their career as an adult performer. Some performers take care to keep these sides of their career separate, but more often these escort accounts are simply fakes using their photos.
