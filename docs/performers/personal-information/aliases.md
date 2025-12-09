@@ -9,9 +9,9 @@ Guidelines relating to a performer's aliases are listed below, roughly sorted by
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
-Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
@@ -27,7 +27,7 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 #### Explanation
 
-Performer aliases must be names that have been used as official credits in an adult video performance. They do not have to be names used as performance aliases in a scene already listed on StashDB. [Eligibility for primary names](../name/#eligible-names) follows the same approach.
+Performer aliases must be names that have been used as official credits in an adult video performance. They do not have to be names used as performance aliases in a scene already listed on StashDB. [Eligibility for primary names](name.md#eligible-names) follows the same approach.
 
 This policy is intended to prevent unintentionally doxxing adult performers. It has the added benefit of disallowing aliases that are largely irrelevant to a database focused on porn videos.
 
@@ -39,7 +39,7 @@ This means that outside of the rare occasion of a performer declining to use a s
 
 !!! warning "Exceptions"
 
-    - [JAV names](../name/#jav-names) follow their own unique rules and may differ from official credits, please see the linked guideline for more details
+    - [JAV names](name.md#jav-names) follow their own unique rules and may differ from official credits, please see the linked guideline for more details
     - A very small number of performers use their legal name as their stage name in adult performances, please see the **Guidance** section below for more details
 
 #### Guidance
@@ -86,7 +86,7 @@ Again, any suspicious aliases that are already in the database should be [report
 
 #### Explanation
 
-Not all names and aliases listed on external sources are appropriate on StashDB. Names must have been used as an official adult credit somewhere to be eligible as a primary name or alias on StashDB. This disallows legal names in almost all instances. Please see [Eligible Aliases](#eligible-aliases/) for more details on alias requirements.
+Not all names and aliases listed on external sources are appropriate on StashDB. Names must have been used as an official adult credit somewhere to be eligible as a primary name or alias on StashDB. This disallows legal names in almost all instances. Please see [Eligible Aliases](#eligible-aliases) for more details on alias requirements.
 
 IMDb, Babepedia, FreeOnes, and Wikipedia are all known to list non-eligible aliases. Often these are suspected to be legal names, but FreeOnes in particular has a habit of making up names by combining two aliases together.
 

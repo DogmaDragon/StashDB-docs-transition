@@ -9,9 +9,9 @@ Guidelines relating to how performer is differentiated from others with the same
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
-Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
@@ -31,7 +31,7 @@ The disambiguation field is used when two or more performers would otherwise sha
 
 #### Guidance
 
-We usually try to avoid duplicating primary names, but sometimes it is unavoidable. If a performer has more than one alias that would be equally appropriate as their primary name, a unique name would be preferred to avoid a disambiguation. Please see [Preferred Names](../name/#preferred-names) for more guidance on choosing a performer's primary name.
+We usually try to avoid duplicating primary names, but sometimes it is unavoidable. If a performer has more than one alias that would be equally appropriate as their primary name, a unique name would be preferred to avoid a disambiguation. Please see [Preferred Names](name.md#preferred-names) for more guidance on choosing a performer's primary name.
 
 For help with choosing a unique descriptor to use as a disambiguation, please see [Disambiguation Formatting](#disambiguation-formatting).
 
@@ -51,11 +51,11 @@ For help with choosing a unique descriptor to use as a disambiguation, please se
 
 #### Explanation
 
-While we try to keep primary names unique, sometimes a single word name like `Jane` or `John` is unavoidable. Maybe they're best known as the single name, or maybe they've only ever used that single name. (Please see [Preferred Names](../name/#preferred-names) for guidance on choosing a performer's primary name.) Regardless, single-name performers must be disambiguated to avoid confusion. This is true even if there are no other performers currently known to share that name on StashDB or elsewhere.
+While we try to keep primary names unique, sometimes a single word name like `Jane` or `John` is unavoidable. Maybe they're best known as the single name, or maybe they've only ever used that single name. (Please see [Preferred Names](name.md#preferred-names) for guidance on choosing a performer's primary name.) Regardless, single-name performers must be disambiguated to avoid confusion. This is true even if there are no other performers currently known to share that name on StashDB or elsewhere.
 
 #### Guidance
 
-If you are adding a disambiguation to an existing single-name performer on StashDB, please make sure that the profile is not an ambiguous catch-all entry representing multiple performers. Each performer must be split out into their own profiles as necessary before a disambiguation may be added. Please see [Ambiguous Performers](/scenes/details/performers/#ambiguous-performers) for more details.
+If you are adding a disambiguation to an existing single-name performer on StashDB, please make sure that the profile is not an ambiguous catch-all entry representing multiple performers. Each performer must be split out into their own profiles as necessary before a disambiguation may be added. Please see [Ambiguous Performers](/scenes/details/performers.md#ambiguous-performers) for more details.
 
 For help with choosing a unique descriptor to use as a disambiguation, please see [Disambiguation Formatting](#disambiguation-formatting).
 

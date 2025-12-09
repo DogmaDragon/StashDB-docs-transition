@@ -9,9 +9,9 @@ Guidelines relating to a performer's primary name are listed below, roughly sort
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
-Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
@@ -35,7 +35,7 @@ A performer's primary name must have been used as an official credit in adult co
 
 #### Guidance
 
-This standard is explained in more detail in the guideline for [Eligible Aliases](../aliases/#eligible-aliases).
+This standard is explained in more detail in the guideline for [Eligible Aliases](aliases.md#eligible-aliases).
 
 
 ## Preferred Names
@@ -58,7 +58,7 @@ We want to use primary names that communicate as clearly as possible who this pe
 
 In other words, we have to consider both *popularity* and *uniqueness*. Of course, performers often have many aliases to choose from, so it won't always be obvious how best to determine and weigh these two characteristics. Many decisions will ultimately rely on an editor's read of the particular situation. In general, consider popular usage first, then select the most unique alias left to break any ties.
 
-It's also important to note that primary names are only eligible if they've been used as an official adult credit, following the same requirements as [Eligible Aliases](../aliases/#eligible-aliases). Other than that, there aren't any hard rules to follow, but there are a few different factors to take into consideration.
+It's also important to note that primary names are only eligible if they've been used as an official adult credit, following the same requirements as [Eligible Aliases](aliases.md#eligible-aliases). Other than that, there aren't any hard rules to follow, but there are a few different factors to take into consideration.
 
 !!! warning "Exceptions"
 
@@ -66,7 +66,7 @@ It's also important to note that primary names are only eligible if they've been
 
 #### Guidance
 
-Any aliases that are significantly more popular than the others should take precedence. Sometimes this is obvious, particularly for more famous performers who have only used one alias with any consistency or frequency. If that's the case, then there's no need to think too hard about it. Just make sure to add a [Disambiguation](../disambiguation/) when necessary.
+Any aliases that are significantly more popular than the others should take precedence. Sometimes this is obvious, particularly for more famous performers who have only used one alias with any consistency or frequency. If that's the case, then there's no need to think too hard about it. Just make sure to add a [Disambiguation](disambiguation.md) when necessary.
 
 But if there is no obvious answer, consider the following questions: 
 
@@ -81,7 +81,7 @@ Hopefully you've been able to shrink your options down to just a few aliases tha
 
 In particular, common single-word names like "Jane" or "John" should be avoided whenever possible, and any that add a last initial like "Jane D." aren't much better. Ideally you want an alias with more than one word, but even that doesn't guarantee uniqueness. A quick search should find any performers using the same name.
 
-But after all of that, sometimes a non-unique name is the only option left. That's fine. Just make sure to add a [Disambiguation](../disambiguation/).
+But after all of that, sometimes a non-unique name is the only option left. That's fine. Just make sure to add a [Disambiguation](disambiguation.md).
 
 !!! quote "Examples"
 
@@ -175,7 +175,7 @@ Diacritics are the marks added above or below a letter to indicate a difference 
 
 #### Guidance
 
-Please be aware that the same considerations explained in [Preferred Names](#preferred-names) still apply here. A name without diacritical marks may still be preferrable as the primary if it's by far the most commonly used spelling for that performer, for example. If that's the case, the version with diacritics should still be included as an alias, assuming it's [eligible](../aliases/#eligible-aliases).
+Please be aware that the same considerations explained in [Preferred Names](#preferred-names) still apply here. A name without diacritical marks may still be preferrable as the primary if it's by far the most commonly used spelling for that performer, for example. If that's the case, the version with diacritics should still be included as an alias, assuming it's [eligible](aliases.md#eligible-aliases).
 
 !!! quote "Examples"
 

@@ -11,7 +11,7 @@ Performer guidelines are sorted into various groups and sub-sections to help edi
 
 As long as you remain within the **Performer Guidelines** section of the website, all of these sections will be listed in the sidebar on the left-hand side for quick navigation. The first group covers guidelines unique to creating, merging, and destroying performers, while the others emulate the tabs within StashDB's edit forms.
 
-We also have a seperate [FAQ section on performers](/faq/#performers), covering subjects that may not qualify as a discrete guideline.
+We also have a seperate [FAQ section on performers](/faq/index.md#performers), covering subjects that may not qualify as a discrete guideline.
 
 For guides and guidelines on different topics, the header across the top of the page will take you to other broad categories.
 
@@ -33,7 +33,7 @@ Each guideline is broken down into the following sections:
 
 The short statements highlighted in blue represent the official guideline itself. Changes to its language require an [official approval process](LINKZ) for all confirmed guidelines.
 
-The message inside the green box is sometimes included underneath it. While not officially approved, [unconfirmed guidelines](/faq/#what-are-unconfirmed-guidelines) are written by admins to reflect a well-established consensus. Editors are still expected to follow and enforce them.
+The message inside the green box is sometimes included underneath it. While not officially approved, [unconfirmed guidelines](/faq/index.md#what-are-unconfirmed-guidelines) are written by admins to reflect a well-established consensus. Editors are still expected to follow and enforce them.
 
 ### Explanation
 

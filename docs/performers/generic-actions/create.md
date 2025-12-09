@@ -9,9 +9,9 @@ Guidelines unique to the creation of a new performer are listed below, roughly s
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
-Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
@@ -31,7 +31,7 @@ Our main concern here is with legality. StashDB cannot properly vet and verify p
 
 Any performers that do not meet one of these two criteria should be rejected or removed:
 
-1. A performer is eligible if they have ever performed for a professional studio that is not [banned from StashDB](/studios/generic-actions/create/#banned-studios). However, any performances known to be filmed when a performer was underage do not count towards eligibility.
+1. A performer is eligible if they have ever performed for a professional studio that is not [banned from StashDB](/studios/generic-actions/create.md#banned-studios). However, any performances known to be filmed when a performer was underage do not count towards eligibility.
 
 2. A performer is eligible if they have at least one verified profile from an adult amateur platform. Accounts on platforms that do not verify the ages and identities of their creators or do not host adult content do not count towards eligibility.
 
@@ -49,11 +49,11 @@ Conversely, an "adult amateur platform" is a service dedicated to hosting adult 
 
 #### Guidance
 
-Practically, this means any performer from a professional studio hosted by StashDB should be safe to add. And since StashDB only allows amateur scenes from verified accounts, any performer from an [amateur channel hosted by StashDB](/studios/generic-actions/create/#amateur-studios) should also be safe to add.
+Practically, this means any performer from a professional studio hosted by StashDB should be safe to add. And since StashDB only allows amateur scenes from verified accounts, any performer from an [amateur channel hosted by StashDB](/studios/generic-actions/create.md#amateur-studios) should also be safe to add.
 
-However it's also worth noting that a performer may still be eligible even if they haven't worked for any StashDB-eligible studios. For example, classic performers whose careers predate digital distribution might not have any StashDB-eligible scenes due to current restrictions on [full movies](/scenes/generic-actions/create/#full-movie-entries) and [split scenes](/scenes/generic-actions/create/#split-movie-scenes). That's okay. Producers of movies primarily released in theaters or on home video can still be considered professional studios. Just make sure the performer wasn't underage at the time, some of those older productions weren't as careful about checking IDs.
+However it's also worth noting that a performer may still be eligible even if they haven't worked for any StashDB-eligible studios. For example, classic performers whose careers predate digital distribution might not have any StashDB-eligible scenes due to current restrictions on [full movies](/scenes/generic-actions/create.md#full-movie-entries) and [split scenes](/scenes/generic-actions/create.md#split-movie-scenes). That's okay. Producers of movies primarily released in theaters or on home video can still be considered professional studios. Just make sure the performer wasn't underage at the time, some of those older productions weren't as careful about checking IDs.
 
-Similarly, some modern amateur performers may be eligible even if none of their content is allowed on StashDB. This is because only scenes from [certain amateur platforms are eligible](/studios/generic-actions/create/#amateur-studios), but a verified account from an ineligible platform can still count towards eligibility. For example, an amateur performer's OnlyFans account can be used to prove eligibility, even though OnlyFans is not a StashDB-eligible platform for amateur scenes. And if all of that performer's content is exclusive to OnlyFans, that's fine too. It just means their profile on StashDB won't have any scenes attached to it.
+Similarly, some modern amateur performers may be eligible even if none of their content is allowed on StashDB. This is because only scenes from [certain amateur platforms are eligible](/studios/generic-actions/create.md#amateur-studios), but a verified account from an ineligible platform can still count towards eligibility. For example, an amateur performer's OnlyFans account can be used to prove eligibility, even though OnlyFans is not a StashDB-eligible platform for amateur scenes. And if all of that performer's content is exclusive to OnlyFans, that's fine too. It just means their profile on StashDB won't have any scenes attached to it.
 
 Now while keeping all of that in mind, how do we quickly verify a performer's eligibility in the edit queue? Links from the following categories are the easiest sources of eligibility:
 

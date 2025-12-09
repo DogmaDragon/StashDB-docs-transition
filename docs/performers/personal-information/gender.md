@@ -9,9 +9,9 @@ Guidelines relating to a performer's sex and gender are listed below, roughly so
 
 For performer guidelines covering different subjects, please see the sidebar to the left.
 
-Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/#why-are-guidelines-written-that-way) of the FAQ.
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/#what-are-unconfirmed-guidelines) of the FAQ for more information.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
@@ -52,4 +52,4 @@ In a few rare but notable cases, a performer's career has continued after a comp
 
 This allows the performer profiles to better reflect the content of the scenes made pre- and post-transition. While the older profile is no longer an accurate representation of their gender identity, it is the best compromise we've found with the tools currently available within the Stash-Box software.
 
-Typically the performer changes their name at the same time, which should help differentiate the two profiles and periods of their career. Otherwise, they may need a [disambiguation](../disambiguation).
+Typically the performer changes their name at the same time, which should help differentiate the two profiles and periods of their career. Otherwise, they may need a [disambiguation](disambiguation.md).
