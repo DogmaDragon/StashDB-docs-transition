@@ -98,12 +98,6 @@ nav:
   - StashDB.org: https://stashdb.org/
 
 
-draft_docs: |
-  faq_getting-started/search.md
-  faq_getting-started/user.md
-  performers/delete.md
-  scenes/delete.md
-
 theme:
   name: material
   logo: stashdb-logo.png
@@ -150,10 +144,7 @@ markdown_extensions:
   - footnotes
   - tables
   - def_list
-  - pymdownx.snippets:
-      auto_append:
-        - includes/invite-code.md
-      url_download: true
+  - pymdownx.snippets
   - toc:
       permalink: true
       toc_depth: 3
