@@ -85,7 +85,7 @@ Voting rights will be granted automatically once you have 10 submissions approve
 
 All edit submissions to StashDB will be subject to approval by the votes of other contributors. All editors with voting access are encouraged to occasionally check the [edit queue](https://stashdb.org/edits){:target="_blank"} and spend a little time reviewing and voting on what's there. Voting on more edits than you submit helps reduce the backlog of pending edits, resulting in a smoother experience for everybody.
 
-However, be aware that abusing the voting system in any way could result in the [removal of editing and voting privileges](/moderation/enforcement/#abuse-of-the-voting-system). Click the hyperlink for examples of what may be considered abuse of the system.
+However, be aware that abusing the voting system in any way could result in the [removal of editing and voting privileges](/moderation/enforcement.md#abuse-of-the-voting-system_1). Click the hyperlink for examples of what may be considered abuse of the system.
 
 [Asking for votes on Discord](LINKZ/faq_getting-started/edits/asking-for-votes/) in order to speed up the approval process is only recommended in specific situations.
 
@@ -141,7 +141,7 @@ Each guideline is broken down into the following sections:
 
 The short statements highlighted in blue represent the official guideline itself. Changes to its language require an [official approval process](LINKZ) for all confirmed guidelines.
 
-The message inside the green box is sometimes included underneath it. While not officially approved, [unconfirmed guidelines](/faq/#what-are-unconfirmed-guidelines) are written by admins to reflect a well-established consensus. Editors are still expected to follow and enforce them.
+The message inside the green box is sometimes included underneath it. While not officially approved, [unconfirmed guidelines](#what-are-unconfirmed-guidelines) are written by admins to reflect a well-established consensus. Editors are still expected to follow and enforce them.
 
 #### Explanation
 
