@@ -1,5 +1,4 @@
 # ignore directories for local testing
-.jekyll-cache/
-_site/
+site/
 .vscode/
 .cache/
