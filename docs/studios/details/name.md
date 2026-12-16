@@ -1,37 +1,20 @@
 ---
-layout: default
-title: "Name"
-nav_order: 1
-has_children: true
-has_toc: false
-parent: Edit Studios
-grand_parent: Studios
-published: false
+title: Studio Name
+hide:
 ---
 
 # Studio Name
-{: .no_toc }
 
-{: .note }
->
-> This page is an [overview]({{ site.baseurl }}/#category-overviews) for studio entries on StashDB ***containing short summaries only***.
-> 
-> For more detailed explanations, click on "*See more...*" under each heading.
+Guidelines relating to a studio's name are listed below, roughly sorted by importance. Individual guidelines are also listed in the right-hand sidebar for quick navigation.
 
-***
+For studio guidelines covering different subjects, please see the sidebar to the left.
 
-<details open markdown="block">
-  <summary>
-    Table of Contents
-  </summary>
-  {: .text-delta }
-1. TOC
-{:toc}
-</details>
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-***
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
-### [Section Name](section-name)
+---
 
-{: .important }
-**One sentence summary.** *[See more...](section-name)*
+!!! info
+
+    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
