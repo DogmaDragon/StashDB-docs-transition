@@ -9,33 +9,42 @@ Guidelines relating to a tag's primary name are listed below, roughly sorted by 
 
 For tag guidelines covering different subjects, please see the sidebar to the left.
 
----
+Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Each guideline starts with a blue callout box styled like this:
-
-!!! abstract ""
-
-    A single sentence containing a brief explanation.
-
-These short statements represent the official guideline itself. Changes to the language within the blue box require an [official approval process](LINKZ) for all confirmed guidelines.
-
-The write-ups below each blue box contain more detailed explanations of the guideline. They provide guidance on how to interpret, apply, and enforce the guideline. These are all approved (and usually written) by StashDB admins, but changes do not require an official approval process. The language here may be modified at any time to improve clarity or reflect changes in the codebase, shared consensus, moderation practices, etc.
-
-[Unconfirmed guidelines](LINKZ) will be marked with their own yellow callout box. While not officially approved, they reflect a well-established consensus and editors are still expected to follow and enforce them.
+Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
 
 ---
 
 ## Changing a Tag's Primary Name
 
-{: .important }
+#### Guideline
+
+{==
+
 **Prioritize brevity, clarity, familiarity, and consistency.**
 
-Since users can rename a tag to anything they'd like from within Stash, a tag's primary name isn't too important. Many will come down to purely subjective personal preference. Because of this, we don't have to worry about Stash too much when (re)naming tags. The main consideration when picking a primary name is how it will be displayed and organized on StashDB itself. Specifically, we want to find a balance between brevity, clarity, and familiarity, as well as its consistency with the naming of other tags. If you feel like a different name would be preferable for a particular tag, be sure to [check its edit history]({{ site.baseurl }}/docs/faq_getting-started/tags/read-tag-edit-histories/) first to see if it's been considered before or why it's using the current primary name.
+==}
+
+#### Explanation
+
+Since users can rename a tag to anything they'd like from within Stash, a tag's primary name isn't too important. Many will come down to purely subjective personal preference. Because of this, we don't have to worry about Stash too much when (re)naming tags. The main consideration when picking a primary name is how it will be displayed and organized on StashDB itself. Specifically, we want to find a balance between brevity, clarity, and familiarity, as well as its consistency with the naming of other tags.
+
+#### Guidance
+
+If you feel like a different name would be preferable for a particular tag, be sure to [check its edit history](/faq/index.md#read-tag-edit-histories) first to see if it's been considered before or why it's using the current primary name.
+
 
 ## Capitalizing Names
 
-{: .important }
+#### Guideline
+
+{==
+
 **Title casing for words and phrases, all-caps with no punctuation for acronyms.**
+
+==}
+
+#### Explanation
 
 Tag names and aliases should follow [proper title-casing](https://capitalizemytitle.com/style/AP/){:target="_blank"} for individual words and phrases. This means most words will only have the first letter capitalized but small words in the middle of a phrase (prepositions, conjunctions, articles, etc.) should be left completely lower case. For example, `Missing or Removed` would be correct. `Missing Or Removed`, `missing or removed`, and `MISSING OR REMOVED` would be incorrect.
 
