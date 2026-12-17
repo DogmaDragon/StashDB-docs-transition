@@ -31,7 +31,7 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 #### Explanation
 
-The earliest known release date for a scene is always the preferred scene date. Production dates should not be used for this field.
+The earliest known release date for a scene is always the preferred scene date. [Production dates](/scenes/details/production-date.md#preferred-production-dates) should not be used for this field.
 
 #### Guidance
 
