@@ -51,24 +51,6 @@ Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. Fo
 
 The maximum size for images in the Stash-Box software is 1280 pixels. Anything larger than that in either dimension will be downscaled automatically to that size. Images may be removed as "low quality" if they are considered too small or blurry if better alternative images are available for the performer. However, no specific minimum resolution has been agreed upon at this time.
 
-## Performer Image Size
-
-#### Guideline
-
-{==
-
-**Images greater than 1280px will be automatically downscaled, "low quality" images may be rejected or removed.**
-
-==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
-#### Explanation
-
-The maximum size for images in the Stash-Box software is 1280 pixels. Anything larger than that in either dimension will be downscaled automatically to that size. Images may be removed as "low quality" if they are considered too small or blurry if better alternative images are available for the performer. However, no specific minimum resolution has been agreed upon at this time.
-
 ## Performer Placeholder Images
 
 #### Guideline

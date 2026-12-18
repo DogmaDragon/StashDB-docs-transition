@@ -59,7 +59,7 @@ nav:
       - Performers: scenes/details/performers.md
       - Studio: scenes/details/studio.md
       - Studio Code: scenes/details/studio-code.md
-      - Details: scenes/details/details.md
+      - Details (Description): scenes/details/details.md
       - Director: scenes/details/director.md
       - Production Date: scenes/details/production-date.md
       - Tags: scenes/details/tags.md
@@ -97,6 +97,9 @@ nav:
   - Changelog: changelog.md
   - StashDB.org: https://stashdb.org/
 
+
+hooks:
+  - hooks/guideline_summary.py
 
 theme:
   name: material

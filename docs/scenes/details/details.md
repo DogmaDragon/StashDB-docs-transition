@@ -1,9 +1,9 @@
 ---
-title: Scene Details
+title: Scene Details (Description)
 hide:
 ---
 
-# Scene Details
+# Scene Details (Description)
 
 Guidelines relating to a scene's written description are listed below, roughly sorted by importance. Individual guidelines are also listed in the right-hand sidebar for quick navigation.
 
