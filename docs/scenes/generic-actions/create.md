@@ -15,6 +15,32 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 ---
 
+## Eligible Scenes
+
+#### Guideline
+
+{==
+
+**Scenes must be sourced from the studio's own website using a community scraper, and any exception must be explained in the edit comment.**
+
+==}
+
+!!! tip ""
+
+    Unconfirmed guideline, subject to change pending formal approval.
+
+#### Explanation
+
+Every scene on StashDB needs a first-party source: the studio's own website, or for amateur creators the [clip platforms](#clip-platform-scenes) they publish on. Third party retailers ([Adult Empire](https://www.adultdvdempire.com/){:target="_blank"}, [Hot Movies](https://www.hotmovies.com/){:target="_blank"}, etc.), databases ([IAFD](https://www.iafd.com/){:target="_blank"}, [Data18](https://www.data18.com/){:target="_blank"}, etc.) and physical releases (DVD, VHS, etc.) are not accepted as a scene's source, because it is too hard to verify which release a file belongs to. This is also why [full movies](#full-movie-entries) and [scenes split from movies](#split-movie-scenes) are only allowed in limited circumstances.
+
+Scenes should be scraped from that source with a scraper from the [community scrapers](https://github.com/stashapp/CommunityScrapers){:target="_blank"} repository, so that every entry is filled in the same way.
+
+#### Guidance
+
+If you could not use a community scraper, or had to fill in any information from somewhere other than the studio's website, say so in the [edit comment](/edits/index.md#edit-comments) of your Create Scene edit, along with where the information came from.
+
+If a scene is no longer available from the studio's website, or the website no longer exists, it can still be added. An archived copy of the scene's page (from the [Wayback Machine](https://web.archive.org/){:target="_blank"}, for example) is almost always the best source, and may be used as the studio link. An archive of any other page (home page, tour page, performer profile, list of scenes, etc.) should only be mentioned in the edit comment. If no archived page can be found, information may be taken from third party databases instead. Remember to add the `Missing or Removed` tag to scenes that are no longer available.
+
 ## Duplicate Scenes
 
 #### Guideline
@@ -31,12 +57,15 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 
 #### Explanation
 
-Exact duplicates should always be rejected or removed. Exceptions may be made for [remasters, rereleases, and redistributions](#remasters-redistributions-and-re-releases) in some cases.
+Two scenes are exact duplicates when they have the same studio, the same release date, the same studio link and the same duration. Exact duplicates should always be rejected or removed.
+
+Scenes that look alike are often not duplicates at all: [remasters, redistributions and re-releases](#remasters-redistributions-and-re-releases) are separate scenes on StashDB, and mistaking them for duplicates is the most common reason a deletion is rejected.
 
 #### Guidance
 
-When deleting duplicate scenes, our preference is to keep the entry with the higher number of unique fingerprints and/or fingerprint submissions.
+When removing a duplicate, keep the entry with the most unique fingerprints and fingerprint submissions.
 
+Accidental duplicates usually happen when a studio offers the same scene in several resolutions with different intros or outros. The files then have different durations and their pHashes do not match, so someone creates a second entry instead of matching the first. To fix this, submit a deletion for the entry with fewer fingerprints and link the entry you are keeping in the edit comment.
 
 ## Remasters, Redistributions, and Re-Releases
 
@@ -44,18 +73,47 @@ When deleting duplicate scenes, our preference is to keep the entry with the hig
 
 {==
 
-**Distinct remasters/redistributions/re-releases are allowed with unique studio links, but cross-posted amateur releases only need one entry.**
+**Distinct remasters/redistributions/re-releases are allowed with unique studio links.**
 
 ==}
 
 #### Explanation
 
-Remasters (higher quality release of an old scene by the same network/studio), redistributions (cross-network releases), and re-releases (same network releases again) are allowed when they have a unique scene entry and URL on a studio website. The [preferred scene date](/scenes/details/date.md#preferred-scene-dates) is the release date of that particular release, not the original's release date. Production dates should not be used for this field either. If a studio changes the release date displayed on their website to make an old scene appear newer, this is not considered a re-release requiring a separate scene entry. All relevant fields including title, description, thumbnail, and scene alias should be sourced from that particular release and not from other releases. Also, please attach a [Remaster](https://stashdb.org/tags/faf494d6-9092-4dd5-86d7-0978c596b547){:target="_blank"}, [Redistribution](https://stashdb.org/tags/1a3906db-b644-41e3-9fe3-d0a26abb0930){:target="_blank"}, or [Re-release](https://stashdb.org/tags/8ffe05b5-9a21-4dba-a94c-c1e441790ece){:target="_blank"} tag when appropriate.
+- A **remaster** is a higher quality release of an old scene by the same studio or network.
+- A **redistribution** is a release of a scene by a different network.
+- A **re-release** is a release of a scene again by the same network.
 
-Note that the above only applies to a "studio website." Self-produced content is often released on multiple [amateur platforms](/studios/generic-actions/create.md#amateur-studios) but each release does not require a separate entry on StashDB. Amateur scenes are organized by creator not by platform and scenes are the same way. Use the oldest known release date and whatever the "best" source appears to be for other fields like title, description, thumbnail, etc. There is no specific guidance on what is considered the "best" at this time, so just rely on your own judgment.
+Each of these is allowed as its own scene when it has its own page on a studio website. If a studio only changes the release date shown on an existing page to make an old scene look new, that is not a re-release and does not get a separate entry.
 
+#### Guidance
 
-## PornHub Scenes
+Fill in every field from that particular release, not from other releases: title, details, cover image, scene aliases and the [release date](/scenes/details/date.md#preferred-scene-dates). The one exception is the [production date](/scenes/details/production-date.md#preferred-production-dates), which is shared by every release of the same footage.
+
+Also add the [Remaster](https://stashdb.org/tags/faf494d6-9092-4dd5-86d7-0978c596b547){:target="_blank"}, [Redistribution](https://stashdb.org/tags/1a3906db-b644-41e3-9fe3-d0a26abb0930){:target="_blank"} or [Re-release](https://stashdb.org/tags/8ffe05b5-9a21-4dba-a94c-c1e441790ece){:target="_blank"} tag as appropriate.
+
+## Cross-Posted Amateur Scenes
+
+#### Guideline
+
+{==
+
+**Amateur scenes posted to several clip platforms only need one entry, combining the best information from each.**
+
+==}
+
+!!! tip ""
+
+    Unconfirmed guideline, subject to change pending formal approval.
+
+#### Explanation
+
+Amateur scenes are organized by creator, not by platform: each creator is their own [studio](/studios/generic-actions/create.md#amateur-studios). The same scene posted to ManyVids, Clips4Sale and IWantClips is therefore a single scene on StashDB, with a link to each platform.
+
+#### Guidance
+
+Scrape the scene from every platform it was posted to and combine the results: use the earliest release date, the highest resolution cover image, and the most complete title and description.
+
+## Clip Platform Scenes
 
 #### Guideline
 
@@ -71,12 +129,19 @@ Note that the above only applies to a "studio website." Self-produced content is
 
 #### Explanation
 
-Scenes from PornHub must be original content uploaded by verified creators. Scenes uploaded by a third party are not allowed. Trailers and abridged scenes from major studios are not allowed. Fan-created content like compilations or PMVs are not allowed.
+This applies to every clip platform that StashDB accepts as an [amateur studio](/studios/generic-actions/create.md#amateur-studios), such as PornHub, ManyVids and Clips4Sale. These platforms verify the age of every creator before they can upload, so StashDB can rely on everyone in the scene being an adult.
+
+Tube sites that let anyone upload without verification are never catalogued: they have no quality control, and their uploads can include stolen or illegal content.
+
+Scenes must be original content uploaded by the creators themselves. Not allowed:
+
+- scenes uploaded by a third party
+- trailers and cut-down versions of scenes from professional studios
+- fan-made content like compilations or PMVs
 
 #### Guidance
 
-Adding scenes with simply "PornHub" as the studio is not allowed. Scenes must use a [sub-studio for the content creator](/studios/generic-actions/create.md#amateur-studios) instead.
-
+Use the [creator's studio](/studios/generic-actions/create.md#amateur-studios) as the scene's studio, never the platform alone: a scene with just "PornHub" or "ManyVids" as its studio is not allowed.
 
 ## Full Movie Entries
 
@@ -84,7 +149,7 @@ Adding scenes with simply "PornHub" as the studio is not allowed. Scenes must us
 
 {==
 
-**Full movies only allowed for JAV releases or western releases available directly from official studio websites.**
+**Full movies are only allowed when the studio's own website offers the whole movie as a single download.**
 
 ==}
 
@@ -94,8 +159,9 @@ Adding scenes with simply "PornHub" as the studio is not allowed. Scenes must us
 
 #### Explanation
 
-Scene entries that represent full movies are only accepted in limited circumstances. Full movies must have an official studio website as its source that provides downloads of the full movie as a single file. Submissions that only have 3rd party retailers (Adult DVD Empire, Hot Movies, etc.) or databases (IAFD, Data18, etc.) as their source may not be accepted. JAV movies have been granted an exception for now since they come almost exclusively as full movie downloads instead of split scenes. We still ask that you hold off until further software developments can be made to better support movies in StashDB.
+A scene entry can represent a full movie, but only when the studio itself sells or offers the full movie as one digital download. This is rare today: most studios release individual web scenes instead. As with any scene, a movie that is only available from third party retailers or databases is [not eligible](#eligible-scenes).
 
+JAV releases are the main exception in practice, since they are almost always released as full movies rather than split scenes.
 
 ## Split Movie Scenes
 
@@ -103,7 +169,7 @@ Scene entries that represent full movies are only accepted in limited circumstan
 
 {==
 
-**Scenes split from movies are only allowed when offered by the studio's 1st party website, not 3rd party storefronts.**
+**Scenes split from movies are only allowed when offered by the studio's own website, not third party storefronts.**
 
 ==}
 
@@ -113,10 +179,8 @@ Scene entries that represent full movies are only accepted in limited circumstan
 
 #### Explanation
 
-Split scenes are expected to have a first party digital source as its primary source of info. Basically, this means a scene from `Studio X` should be sourced from `StudioX.com`. All info (release date, title, description, scene aliases, etc.) should match the first party digital release when possible. If the scene did not have a first party digital release, then it is not eligible on StashDB at this time. We are waiting for further developments regarding movies and release groups on Stash-Box before including physical releases (VHS, DVD, etc.) and third party retailers ([Adult Empire](https://www.adultdvdempire.com/){:target="_blank"}, [Hot Movies](https://www.hotmovies.com/){:target="_blank"}, etc.) on StashDB.
+Like any other scene, a scene split from a movie must come from the studio's own website, and every field (release date, title, description, scene aliases, etc.) should match that release. A scene that was never released digitally by its studio is not eligible: rips of DVDs, VHS tapes and other physical releases can't be reliably verified, and neither can scenes split by third party retailers.
 
 #### Guidance
 
-If a split scene is no longer available from the studio's website or if the studio's website no longer exists, it can still be added to StashDB. An archived page (from the [Wayback Machine](https://web.archive.org/){:target="_blank"}, for example) is almost always the best primary source for info. A link to an archive of the scene's page may be used as the studio link as well, but if your source is an archive of a different page (home page, tour page, performer profile, list of scenes, etc.) then it should only be used in your edit comment. If no archived page can be found, info may be sourced from third party databases ([IAFD](https://www.iafd.com/){:target="_blank"}, [Data18](https://www.data18.com/){:target="_blank"}, etc.) instead. Also, don't forget to include the `Missing or Removed` tag for unavailable scenes.
-
-Third party storefronts are not acceptable as a studio link. These URLs may be included in the edit comment if they were used as a supplemental source of info.
+Scenes that have since disappeared from the studio's website can still be added from an archived copy, see [Eligible Scenes](#eligible-scenes). Third party storefronts are never acceptable as a studio link, but may be mentioned in the edit comment if they were used as a supplemental source.

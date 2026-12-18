@@ -31,7 +31,6 @@ Currently, the only studios explicitly banned from StashDB for content alone are
 
 While not listed individually here, other scenes and studios that are known to violate the consent of their performers are not allowed anywhere on StashDB and will be rejected or removed. Any scenes or images that are known to include underage performers will also be rejected or removed.
 
-
 ## Amateur Studios
 
 #### Guideline
@@ -52,8 +51,7 @@ Each creator should be their own studio on StashDB. For example, "Jane Doe" or "
 
 For creators that are exclusively on a single platform, the platform may be used as a parent/network studio. For example, if Jane Doe only produces scenes for PornHub then the studio "Jane Doe" can be a sub-studio of "PornHub". If "Jane Doe" scenes are no longer exclusively on PornHub, then PornHub can easily be removed as the parent/network and the studio can be expanded to include other forms of distribution.
 
-Creators must be verified by PornHub for their channel on that platform to be allowed on StashDB. Please see this section dedicated to [adding PornHub scenes](/scenes/generic-actions/create.md#pornhub-scenes).
-
+Creators must be verified by the platform, meaning it has checked their age, before their scenes are allowed on StashDB. Please see this section dedicated to [adding clip platform scenes](/scenes/generic-actions/create.md#clip-platform-scenes).
 
 ## Classic Studios
 
@@ -72,7 +70,6 @@ Creators must be verified by PornHub for their channel on that platform to be al
 #### Explanation
 
 Older studios are currently allowed on StashDB only in limited circumstances. Studios and scenes that pre-date digital distribution where content is only available as rips of home video releases or third party resellers are not allowed on StashDB at this time. This includes content that can only be sourced from marketplaces that sell digital scenes and movies like Adult DVD Empire or Hot Movies. At this time, all professional scenes and studios must be available digitally from an official studio website or network. The reasoning for this is due to a desire to move slowly with this content, so it may change in the future. Please also see our policy on [full movie scene entries](/scenes/generic-actions/create.md#full-movie-entries).
-
 
 ## Animated Studios
 
