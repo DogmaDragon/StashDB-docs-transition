@@ -1,0 +1,399 @@
+# Old Jekyll addresses (guidelines.stashdb.org/docs/...) mapped to their new pages.
+# Anchors are handled correctly thanks to hooks/redirects.py which writes a tiny bit of
+# javascript to translate old anchors to new anchors.
+docs/changelog:
+    to: changelog.md
+docs/faq_getting-started:
+    to: faq/index.md
+docs/faq_getting-started/drafts:
+    to: guides/submitting-drafts.md
+docs/faq_getting-started/drafts/submit-from-stash:
+    to: guides/submitting-drafts.md
+docs/faq_getting-started/edits:
+    to: faq/index.md#editors
+    anchors:
+        losing-edit-access: moderation/enforcement.md
+        updating-edits: faq/index.md#how-do-i-update-my-pending-edit
+        cancelling-edits: faq/index.md#how-do-i-cancel-my-pending-edit
+        voting: faq/index.md#how-many-votes-approves-or-rejects-an-edit
+        asking-for-votes: edits/index.md#asking-for-votes
+        edit-comments: edits/index.md#edit-comments
+        low-effort-submissions: edits/index.md#low-effort-submissions
+        bulk-edits: edits/index.md#bulk-edits
+docs/faq_getting-started/edits/asking-for-votes:
+    to: edits/index.md#asking-for-votes
+docs/faq_getting-started/edits/bulk-edits:
+    to: edits/index.md#bulk-edits
+docs/faq_getting-started/edits/cancelling-edits:
+    to: faq/index.md#how-do-i-cancel-my-pending-edit
+docs/faq_getting-started/edits/edit-comments:
+    to: edits/index.md#edit-comments
+docs/faq_getting-started/edits/low-effort-submissions:
+    to: edits/index.md#low-effort-submissions
+docs/faq_getting-started/edits/moderation-enforcement:
+    to: moderation/enforcement.md
+    anchors:
+        abuse-of-the-edit-system-1: moderation/enforcement.md#abuse-of-the-edit-system_1
+        abuse-of-the-voting-system-1: moderation/enforcement.md#abuse-of-the-voting-system_1
+        abuse-of-the-comment-system-1: moderation/enforcement.md#abuse-of-the-comment-system_1
+        repeated-violations-of-the-guidelines-1: moderation/enforcement.md#repeated-violations-of-the-guidelines_1
+        technical-hacks-or-exploits-1: moderation/enforcement.md#technical-hacks-or-exploits_1
+        any-other-misconduct-considered-serious-enough-to-warrant-action-1: moderation/enforcement.md#any-other-misconduct-considered-serious-enough-to-warrant-action_1
+docs/faq_getting-started/edits/updating-edits:
+    to: faq/index.md#how-do-i-update-my-pending-edit
+docs/faq_getting-started/edits/voting:
+    to: faq/index.md#how-many-votes-approves-or-rejects-an-edit
+docs/faq_getting-started/performers:
+    to: faq/index.md#performers
+    anchors:
+        ambiguous-performers: scenes/details/performers.md#ambiguous-performers
+        image-sort-order: faq/index.md#how-does-stashdb-decide-the-order-of-performer-images-is-there-a-way-to-manually-rearrange-them
+        performer-edit-comments: edits/index.md#edit-comments
+docs/faq_getting-started/performers/ambiguous-performers:
+    to: scenes/details/performers.md#ambiguous-performers
+docs/faq_getting-started/performers/image-sort-order:
+    to: faq/index.md#how-does-stashdb-decide-the-order-of-performer-images-is-there-a-way-to-manually-rearrange-them
+docs/faq_getting-started/performers/performer-edit-comments:
+    to: edits/index.md#edit-comments
+docs/faq_getting-started/scenes:
+    to: faq/index.md#scenes
+    anchors:
+        duplicate-scenes: scenes/generic-actions/create.md#duplicate-scenes
+        check-performers: faq/index.md#check-performers
+        scene-edit-comments: edits/index.md#edit-comments
+docs/faq_getting-started/scenes/check-performers:
+    to: faq/index.md#check-performers
+docs/faq_getting-started/scenes/duplicate-scenes:
+    to: scenes/generic-actions/create.md#duplicate-scenes
+docs/faq_getting-started/scenes/scene-edit-comments:
+    to: edits/index.md#edit-comments
+docs/faq_getting-started/stashdb:
+    to: faq/index.md#the-basics
+    anchors:
+        accessing-stashdb: getting-started/accessing-stashdb.md
+        accessing-stash-boxes: guides/accessing-stash-boxes.md
+        using-stashdb: getting-started/using-stashdb.md
+        contributing-to-stashdb: getting-started/editing-stashdb.md
+        joining-discord-and-matrix: guides/joining-discourse-and-discord.md
+        what-is-stashdb: faq/index.md#what-is-stashdb
+        what-makes-stashdb-better: faq/index.md#what-makes-stashdb-better
+        whats-a-phash: faq/index.md#whats-a-phash
+        whats-a-stashid: faq/index.md#whats-a-stashid
+        unconfirmed-guidelines: faq/index.md#what-are-unconfirmed-guidelines
+        guideline-proposals: guides/guideline-proposals.md
+        backlog-spreadsheet: faq/index.md#where-do-i-report-mis-matched-fingerprints
+        ad-blockers: faq/index.md#why-do-some-images-on-stashdb-appear-broken
+docs/faq_getting-started/stashdb/accessing-stash-boxes:
+    to: guides/accessing-stash-boxes.md
+docs/faq_getting-started/stashdb/accessing-stashdb:
+    to: getting-started/accessing-stashdb.md
+docs/faq_getting-started/stashdb/ad-blockers:
+    to: faq/index.md#why-do-some-images-on-stashdb-appear-broken
+docs/faq_getting-started/stashdb/backlog-spreadsheet:
+    to: faq/index.md#where-do-i-report-mis-matched-fingerprints
+docs/faq_getting-started/stashdb/contributing-to-stashdb:
+    to: getting-started/editing-stashdb.md
+docs/faq_getting-started/stashdb/guideline-proposals:
+    to: guides/guideline-proposals.md
+docs/faq_getting-started/stashdb/joining-discord-and-matrix:
+    to: guides/joining-discourse-and-discord.md
+docs/faq_getting-started/stashdb/unconfirmed-guidelines:
+    to: faq/index.md#what-are-unconfirmed-guidelines
+docs/faq_getting-started/stashdb/using-stashdb:
+    to: getting-started/using-stashdb.md
+docs/faq_getting-started/stashdb/what-is-stashdb:
+    to: faq/index.md#what-is-stashdb
+docs/faq_getting-started/stashdb/what-makes-stashdb-better:
+    to: faq/index.md#what-makes-stashdb-better
+docs/faq_getting-started/stashdb/whats-a-phash:
+    to: faq/index.md#whats-a-phash
+docs/faq_getting-started/stashdb/whats-a-stashid:
+    to: faq/index.md#whats-a-stashid
+docs/faq_getting-started/studios:
+    to: faq/index.md#studios
+    anchors:
+        duplicate-studios: faq/index.md#duplicate-studios
+        check-image-size: faq/index.md#check-image-size
+        studio-edit-comments: edits/index.md#edit-comments
+docs/faq_getting-started/studios/check-image-size:
+    to: faq/index.md#check-image-size
+docs/faq_getting-started/studios/duplicate-studios:
+    to: faq/index.md#duplicate-studios
+docs/faq_getting-started/studios/studio-edit-comments:
+    to: edits/index.md#edit-comments
+docs/faq_getting-started/tags:
+    to: faq/index.md#tags
+    anchors:
+        read-tag-edit-histories: faq/index.md#read-tag-edit-histories
+        check-tag-usage: faq/index.md#check-tag-usage
+        scraped-vs-manual-tags: faq/index.md#scraped-vs-manual-tags
+        sorted-vs-unsorted-tags: faq/index.md#sorted-vs-unsorted-tags
+        merging-and-destroying-tags: faq/index.md#merging-and-destroying-tags
+        tag-edit-comments: edits/index.md#edit-comments
+docs/faq_getting-started/tags/check-tag-usage:
+    to: faq/index.md#check-tag-usage
+docs/faq_getting-started/tags/merging-and-destroying-tags:
+    to: faq/index.md#merging-and-destroying-tags
+docs/faq_getting-started/tags/read-tag-edit-histories:
+    to: faq/index.md#read-tag-edit-histories
+docs/faq_getting-started/tags/scraped-vs-manual-tags:
+    to: faq/index.md#scraped-vs-manual-tags
+docs/faq_getting-started/tags/sorted-vs-unsorted-tags:
+    to: faq/index.md#sorted-vs-unsorted-tags
+docs/faq_getting-started/tags/tag-edit-comments:
+    to: edits/index.md#edit-comments
+docs/performers:
+    to: performers/index.md
+docs/performers/create:
+    to: performers/generic-actions/create.md
+    anchors:
+        performer-eligibility: performers/generic-actions/create.md#performer-eligibility
+docs/performers/create/performer-eligibility:
+    to: performers/generic-actions/create.md#performer-eligibility
+docs/performers/edit:
+    to: performers/index.md
+docs/performers/edit/disambiguation:
+    to: performers/personal-information/disambiguation.md
+    anchors:
+        formatting: performers/personal-information/disambiguation.md#disambiguation-formatting
+        single-names: performers/personal-information/disambiguation.md#disambiguating-single-names
+docs/performers/edit/disambiguation/disambiguating-single-names:
+    to: performers/personal-information/disambiguation.md#disambiguating-single-names
+docs/performers/edit/disambiguation/disambiguation-formatting:
+    to: performers/personal-information/disambiguation.md#disambiguation-formatting
+docs/performers/edit/gender:
+    to: performers/personal-information/gender.md
+    anchors:
+        performer-self-identity: performers/personal-information/gender.md#personal-gender-identity
+docs/performers/edit/gender/self-identity:
+    to: performers/personal-information/gender.md#personal-gender-identity
+docs/performers/edit/performer-aliases:
+    to: performers/personal-information/aliases.md
+    anchors:
+        eligible-aliases: performers/personal-information/aliases.md#eligible-aliases
+        suspicious-aliases: performers/personal-information/aliases.md#suspicious-aliases
+docs/performers/edit/performer-aliases/eligible-aliases:
+    to: performers/personal-information/aliases.md#eligible-aliases
+docs/performers/edit/performer-aliases/suspicious-aliases:
+    to: performers/personal-information/aliases.md#suspicious-aliases
+docs/performers/edit/performer-images:
+    to: performers/images.md
+    anchors:
+        aspect-ratio: performers/images.md#performer-aspect-ratio
+        image-size: performers/images.md#performer-image-size
+        placeholders: performers/images.md#performer-placeholder-images
+        watermarks--logos: performers/images.md#performer-watermarks-logos
+        multiple-performers: performers/images.md#multiple-performer-images
+        hardcore-images: performers/images.md#hardcore-performer-images
+        bdsm-images: performers/images.md#bdsm-performer-images
+        animated-images: performers/images.md#animated-performer-images
+        image-selection: performers/images.md#performer-image-selection
+docs/performers/edit/performer-images/animated-performer-images:
+    to: performers/images.md#animated-performer-images
+docs/performers/edit/performer-images/bdsm-performer-images:
+    to: performers/images.md#bdsm-performer-images
+docs/performers/edit/performer-images/hardcore-performer-images:
+    to: performers/images.md#hardcore-performer-images
+docs/performers/edit/performer-images/multi-performer-images:
+    to: performers/images.md#multiple-performer-images
+docs/performers/edit/performer-images/performer-aspect-ratio:
+    to: performers/images.md#performer-aspect-ratio
+docs/performers/edit/performer-images/performer-image-selection:
+    to: performers/images.md#performer-image-selection
+docs/performers/edit/performer-images/performer-image-size:
+    to: performers/images.md#performer-image-size
+docs/performers/edit/performer-images/performer-placeholder-images:
+    to: performers/images.md#performer-placeholder-images
+docs/performers/edit/performer-images/performer-watermarks_logos:
+    to: performers/images.md#performer-watermarks-logos
+docs/performers/edit/performer-links:
+    to: performers/links.md
+    anchors:
+        personal-links: performers/links.md#personal-links
+docs/performers/edit/performer-links/personal-links:
+    to: performers/links.md#personal-links
+docs/performers/edit/performer-name:
+    to: performers/personal-information/name.md
+    anchors:
+        preferred-names: performers/personal-information/name.md#preferred-names
+        jav-names: performers/personal-information/name.md#jav-names
+        suspicious-names: performers/personal-information/aliases.md#suspicious-aliases
+        diacritics-in-names: performers/personal-information/name.md#diacritics
+docs/performers/edit/performer-name/diacritics:
+    to: performers/personal-information/name.md#diacritics
+docs/performers/edit/performer-name/jav-names:
+    to: performers/personal-information/name.md#jav-names
+docs/performers/edit/performer-name/preferred-names:
+    to: performers/personal-information/name.md#preferred-names
+docs/performers/edit/performer-name/suspicious-names:
+    to: performers/personal-information/aliases.md#suspicious-aliases
+docs/performers/merge:
+    to: performers/generic-actions/merge.md
+    anchors:
+        performer-merge-targets: performers/generic-actions/merge.md#merge-targets
+        set-performance-aliases: performers/generic-actions/merge.md#update-performance-aliases
+docs/performers/merge/performer-merge-targets:
+    to: performers/generic-actions/merge.md#merge-targets
+docs/performers/merge/set-performer-aliases:
+    to: performers/generic-actions/merge.md#update-performance-aliases
+docs/scenes:
+    to: scenes/index.md
+docs/scenes/create:
+    to: scenes/generic-actions/create.md
+    anchors:
+        duplicates: scenes/generic-actions/create.md#duplicate-scenes
+        re-releases: scenes/generic-actions/create.md#remasters-redistributions-and-re-releases
+        pornhub: scenes/generic-actions/create.md#clip-platform-scenes
+        full-movies: scenes/generic-actions/create.md#full-movie-entries
+        split-movies: scenes/generic-actions/create.md#split-movie-scenes
+docs/scenes/create/duplicate-scenes:
+    to: scenes/generic-actions/create.md#duplicate-scenes
+docs/scenes/create/full-movie-entries:
+    to: scenes/generic-actions/create.md#full-movie-entries
+docs/scenes/create/pornhub-scenes:
+    to: scenes/generic-actions/create.md#clip-platform-scenes
+docs/scenes/create/re-releases:
+    to: scenes/generic-actions/create.md#remasters-redistributions-and-re-releases
+docs/scenes/create/split-movie-scenes:
+    to: scenes/generic-actions/create.md#split-movie-scenes
+docs/scenes/edit:
+    to: scenes/index.md
+docs/scenes/edit/scene-aliases:
+    to: scenes/details/performers.md
+    anchors:
+        preferred-aliases: scenes/details/performers.md#preferred-scene-aliases
+docs/scenes/edit/scene-aliases/preferred-scene-aliases:
+    to: scenes/details/performers.md#preferred-scene-aliases
+docs/scenes/edit/scene-date:
+    to: scenes/details/date.md
+    anchors:
+        preferred-dates: scenes/details/date.md#preferred-scene-dates
+docs/scenes/edit/scene-date/preferred-scene-dates:
+    to: scenes/details/date.md#preferred-scene-dates
+docs/scenes/edit/scene-description:
+    to: scenes/details/details.md
+    anchors:
+        preferred-descriptions: scenes/details/details.md#preferred-scene-descriptions
+        correcting-descriptions: scenes/details/details.md#correcting-scene-descriptions
+        preferred-language: scenes/details/details.md#preferred-description-language
+docs/scenes/edit/scene-description/correcting-scene-descriptions:
+    to: scenes/details/details.md#correcting-scene-descriptions
+docs/scenes/edit/scene-description/preferred-description-language:
+    to: scenes/details/details.md#preferred-description-language
+docs/scenes/edit/scene-description/preferred-scene-descriptions:
+    to: scenes/details/details.md#preferred-scene-descriptions
+docs/scenes/edit/scene-images:
+    to: scenes/images.md
+    anchors:
+        animated-covers: scenes/images.md#animated-scene-covers
+docs/scenes/edit/scene-images/animated-scene-covers:
+    to: scenes/images.md#animated-scene-covers
+docs/scenes/edit/scene-performers:
+    to: scenes/details/performers.md
+    anchors:
+        missing-performers: scenes/details/performers.md#missing-performers
+        ambiguous-performers: scenes/details/performers.md#ambiguous-performers
+docs/scenes/edit/scene-performers/ambiguous-performers:
+    to: scenes/details/performers.md#ambiguous-performers
+docs/scenes/edit/scene-performers/missing-performers:
+    to: scenes/details/performers.md#missing-performers
+docs/scenes/edit/scene-tags:
+    to: scenes/details/tags.md
+    anchors:
+        priority-sources: scenes/details/tags.md#priority-sources-for-scene-tags
+        picking-tags: scenes/details/tags.md#picking-scene-tags
+docs/scenes/edit/scene-tags/picking-scene-tags:
+    to: scenes/details/tags.md#picking-scene-tags
+docs/scenes/edit/scene-tags/priority-tag-sources:
+    to: scenes/details/tags.md#priority-sources-for-scene-tags
+docs/scenes/edit/scene-title:
+    to: scenes/details/title.md
+    anchors:
+        preferred-titles: scenes/details/title.md#preferred-scene-titles
+        correcting-titles: scenes/details/title.md#correcting-scene-titles
+        preferred-language: scenes/details/title.md#preferred-title-language
+docs/scenes/edit/scene-title/correcting-scene-titles:
+    to: scenes/details/title.md#correcting-scene-titles
+docs/scenes/edit/scene-title/preferred-scene-titles:
+    to: scenes/details/title.md#preferred-scene-titles
+docs/scenes/edit/scene-title/preferred-title-language:
+    to: scenes/details/title.md#preferred-title-language
+docs/scenes/edit/studio-code/preferred-studio-codes:
+    to: scenes/details/studio-code.md
+docs/studios:
+    to: studios/index.md
+docs/studios/create:
+    to: studios/generic-actions/create.md
+    anchors:
+        banned: studios/generic-actions/create.md#banned-studios
+        amateur: studios/generic-actions/create.md#amateur-studios
+        classic: studios/generic-actions/create.md#classic-studios
+        animated: studios/generic-actions/create.md#animated-studios
+docs/studios/create/amateur-studios:
+    to: studios/generic-actions/create.md#amateur-studios
+docs/studios/create/animated-studios:
+    to: studios/generic-actions/create.md#animated-studios
+docs/studios/create/banned-studios:
+    to: studios/generic-actions/create.md#banned-studios
+docs/studios/create/classic-studios:
+    to: studios/generic-actions/create.md#classic-studios
+docs/studios/edit:
+    to: studios/index.md
+docs/studios/edit/studio-images:
+    to: studios/images.md
+    anchors:
+        seasonal-logos: studios/images.md#seasonal-logos
+docs/studios/edit/studio-images/seasonal-logos:
+    to: studios/images.md#seasonal-logos
+docs/tags:
+    to: tags/index.md
+docs/tags/create:
+    to: tags/generic-actions/create.md
+    anchors:
+        duplicates: tags/generic-actions/create.md#duplicate-tags
+        requirements: tags/generic-actions/create.md#new-tag-requirements
+docs/tags/create/duplicate-tags:
+    to: tags/generic-actions/create.md#duplicate-tags
+docs/tags/create/new-tag-requirements:
+    to: tags/generic-actions/create.md#new-tag-requirements
+docs/tags/delete:
+    to: tags/generic-actions/destroy.md
+    anchors:
+        destroying-tags: tags/generic-actions/destroy.md#destroying-tags
+docs/tags/delete/destroying-tags:
+    to: tags/generic-actions/destroy.md#destroying-tags
+docs/tags/edit:
+    to: tags/index.md
+docs/tags/edit/tag-aliases:
+    to: tags/details/aliases.md
+    anchors:
+        adding-tag-aliases: tags/details/aliases.md#adding-tag-aliases
+        capitalizing-aliases: tags/details/aliases.md#capitalizing-aliases
+docs/tags/edit/tag-aliases/adding-tag-aliases:
+    to: tags/details/aliases.md#adding-tag-aliases
+docs/tags/edit/tag-aliases/capitalizing-aliases:
+    to: tags/details/aliases.md#capitalizing-aliases
+docs/tags/edit/tag-category:
+    to: tags/details/category.md
+    anchors:
+        assigning-tag-categories: tags/details/category.md#assigning-tag-categories
+docs/tags/edit/tag-category/assigning-tag-categories:
+    to: tags/details/category.md#assigning-tag-categories
+docs/tags/edit/tag-name:
+    to: tags/details/name.md
+    anchors:
+        changing-a-tags-primary-name: tags/details/name.md#changing-a-tags-primary-name
+        capitalizing-names: tags/details/name.md#capitalizing-names
+docs/tags/edit/tag-name/capitalizing-names:
+    to: tags/details/name.md#capitalizing-names
+docs/tags/edit/tag-name/changing-a-tags-primary-name:
+    to: tags/details/name.md#changing-a-tags-primary-name
+docs/tags/merge:
+    to: tags/generic-actions/merge.md
+    anchors:
+        merge-targets: tags/generic-actions/merge.md#tag-merge-targets
+        sorted-tags: tags/generic-actions/merge.md#merging-sorted-tags
+docs/tags/merge/merging-sorted-tags:
+    to: tags/generic-actions/merge.md#merging-sorted-tags
+docs/tags/merge/tag-merge-targets:
+    to: tags/generic-actions/merge.md#tag-merge-targets
