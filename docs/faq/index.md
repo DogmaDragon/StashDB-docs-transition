@@ -1,7 +1,7 @@
 ---
 title: FAQ
 hide:
-  - navigation
+    - navigation
 ---
 
 # Frequently Asked Questions
@@ -59,7 +59,7 @@ Be sure to disable your browser's ad-blocker for StashDB's domain, or add the do
 {: .important }
 **You can update your own pending edit exactly once, otherwise you may need to cancel and resubmit.**
 
-You can update your own pending edits up to three times. After that, you may need to [cancel the edit]() before resubmitting it to the queue. [Cancelled edits cannot be revived](), so you may need to start over from the beginning.
+You can update your own pending edits up to three times. After that, you may need to [cancel the edit](<>) before resubmitting it to the queue. [Cancelled edits cannot be revived](<>), so you may need to start over from the beginning.
 
 The "Update Edit" button is only visible when viewing the page dedicated to an individual edit. It is not visible within the edit queue. To find it, click the heading in the top left of the edit card. It should say something like "Create Scene" or "Modify Performer". You should then see a blue "Update Edit" button at the bottom of the page. Clicking that button will take you to the edit form in the same state as the current submission. Just remember to leave an additional [edit comment](LINKZ/faq_getting-started/edits/edit-comments/) explaining your new adjustments before clicking "Submit Edit" again.
 
@@ -73,13 +73,13 @@ In some situations, you may want to cancel your own pending edit. Perhaps you've
 
 The "Cancel Edit" button is only visible when viewing the page dedicated to an individual edit. It is not visible within the edit queue. To find it, click the heading in the top left of the edit card. It should say something like "Create Scene" or "Modify Performer". You should then see a red "Cancel Edit" button at the bottom of the page.
 
-Take care when cancelling your edit because it [cannot be undone](). If you wish to revive a cancelled edit, you'll need to start from the beginning to recreate it from scratch.
+Take care when cancelling your edit because it [cannot be undone](<>). If you wish to revive a cancelled edit, you'll need to start from the beginning to recreate it from scratch.
 
 <!--
 ### Can I revive a cancelled or rejected edit?
 -->
 
-### When can I vote on somebody else's edits? 
+### When can I vote on somebody else's edits?
 
 Voting rights will be granted automatically once you have 10 submissions approved. You do not need to request voting access, the Stash-Box system handles it for you. You should see the VOTE role in your user profile after you've been granted permission.
 
@@ -93,11 +93,11 @@ However, be aware that abusing the voting system in any way could result in the 
 
 Different voting thresholds apply to destructive vs. non-destructive edits.
 
-Edits considered ***non-destructive*** may be approved immediately if they receive three unanimous YES votes. They may also be rejected immediately with three unanimous NO votes. Waiting periods are only required when there are less than 3 votes or when the vote is non-unanimous. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be ***approved*** at the end of the waiting period for non-destructive edits.
+Edits considered _**non-destructive**_ may be approved immediately if they receive three unanimous YES votes. They may also be rejected immediately with three unanimous NO votes. Waiting periods are only required when there are less than 3 votes or when the vote is non-unanimous. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be _**approved**_ at the end of the waiting period for non-destructive edits.
 
-***Destructive edits*** (Merge and Destroy requests, mostly) always require a minimum waiting period to pass before it is approved or rejected. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be ***rejected*** for destructive edits.
+_**Destructive edits**_ (Merge and Destroy requests, mostly) always require a minimum waiting period to pass before it is approved or rejected. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be _**rejected**_ for destructive edits.
 
-However, [updating an edit]() will reset the waiting period and the vote total. Please see the linked FAQ entry for more details.
+However, [updating an edit](<>) will reset the waiting period and the vote total. Please see the linked FAQ entry for more details.
 
 To check the status of a particular edit, let your cursor hover over "Voting closes in X days" in the top right corner of the edit card. It will show you — based on the current vote total — the exact date and time the voting period will end. It will also say whether the edit will be rejected or approved with the current vote total.
 
@@ -109,7 +109,7 @@ The ABSTAIN vote does affect the edit queue's "Voted" filter, presented as a dro
 
 However, be aware that any edit you've voted ABSTAIN on will start triggering notifications under default settings after every update or comment it receives. This could be useful if you'd like to watch an edit before voting YES or NO, but it could also result in a lot of unwanted notifications if you only want to hide them using the "Not Yet Voted" filter.
 
-Finally, any previous YES or NO votes on an [updated edit]() will be reverted to ABSTAIN. This is used to reset the vote total after a pending edit is changed. By default, this will also trigger a notification within StashDB, prompting voters to review the changes before voting again.
+Finally, any previous YES or NO votes on an [updated edit](<>) will be reverted to ABSTAIN. This is used to reset the vote total after a pending edit is changed. By default, this will also trigger a notification within StashDB, prompting voters to review the changes before voting again.
 
 ### Why are guidelines written that way?
 
@@ -150,10 +150,23 @@ Often examples will be listed in a gray box at the bottom of the section, like t
     :white_check_mark: **[Correct Example]()**
     :   - *Brief explanation of why it's correct*
         - *Correct examples usually link to a real-world example whenever possible*
-     
+
     :x: **`Incorrect Example`**
     :   - *Brief explanation of why it's incorrect*
         - *Incorrect examples are usually unlinked variations of the good example above it*
+
+### Which sources can I trust?
+
+Information on StashDB should come from **primary sources** whenever possible: the studio's own website, the release itself (such as the 2257 notice in a video or the back of a DVD cover), and the performers' own verified accounts.
+
+Secondary and tertiary sources, such as databases and other sites that collect their information from elsewhere, can fill gaps when no primary source is available. Any information taken from them needs extra scrutiny, in proportion to how trustworthy the source is. What matters most is who adds information to a source, and whether a person checks it before it goes in:
+
+- **Databases curated by a small group of experienced contributors**, such as [IAFD](https://www.iafd.com/){:target="_blank"} and [Indexxx](https://www.indexxx.com/){:target="_blank"}, have a good reputation and are often used. [Data18](https://www.data18.com/){:target="_blank"} is also useful, but less reliable than these.
+- **Sites that anyone can edit with little oversight**, such as FreeOnes and Babepedia, have far more contributors with lower standards for accuracy, and should be treated with suspicion.
+- **Sites populated by automated scrapers** can cover a huge amount of content very quickly, but mistakes slip through because nobody reviews them. [ThePornDB](/guides/accessing-stash-boxes.md#theporndb) takes this approach, so its metadata is less reliable as a source for StashDB. If you're submitting metadata that you've sourced from ThePornDB we ask that you scrape it using a Community scraper first to ensure that the metadata matches our standards.
+- **Sites that offer pirated content**, through magnet links or otherwise, are never acceptable as a source.
+
+This is the reason StashDB works the way it does: every submission is reviewed and voted on by other editors before it is added to the database. Whatever your source, say where your information came from in the [edit comment](/edits/index.md#edit-comments), so that voters can check it.
 
 ---
 
