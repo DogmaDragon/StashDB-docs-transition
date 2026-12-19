@@ -168,6 +168,10 @@ Secondary and tertiary sources, such as databases and other sites that collect t
 
 This is the reason StashDB works the way it does: every submission is reviewed and voted on by other editors before it is added to the database. Whatever your source, say where your information came from in the [edit comment](/edits/index.md#edit-comments), so that voters can check it.
 
+### Where can I find out how to handle a specific studio?
+
+Some studios structure their metadata in ways that need extra explanation, such as where to find their studio codes or which of their sites to use. Contributors often write these up on our Discourse forum under the [#metadata-structure](https://discourse.stashapp.cc/tag/metadata-structure){:target="_blank"} tag. Check there before adding scenes from an unfamiliar studio, and consider writing one up yourself once you have worked out a tricky studio.
+
 ---
 
 ## Performers
