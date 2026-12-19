@@ -29,11 +29,15 @@ Every scene on StashDB needs a first-party source: the studio's own website, or 
 
 Scenes should be scraped from that source with a scraper from the [community scrapers](https://github.com/stashapp/CommunityScrapers){:target="_blank"} repository, so that every entry is filled in the same way.
 
+!!! warning "Exceptions"
+
+    - [JAV scenes](#jav-scenes) may be sourced from r18.dev when the studio's website does not have the release, please see the linked guideline for more details
+
 #### Guidance
 
 If you could not use a community scraper, or had to fill in any information from somewhere other than the studio's website, say so in the [edit comment](/edits/index.md#edit-comments) of your Create Scene edit, along with where the information came from.
 
-If a scene is no longer available from the studio's website, or the website no longer exists, it can still be added. An archived copy of the scene's page (from the [Wayback Machine](https://web.archive.org/){:target="_blank"}, for example) is almost always the best source, and may be used as the studio link. An archive of any other page (home page, tour page, performer profile, list of scenes, etc.) should only be mentioned in the edit comment. If no archived page can be found, information may be taken from third party databases instead. Remember to add the `Missing or Removed` tag to scenes that are no longer available.
+If a scene is no longer available from the studio's website, or the website no longer exists, it can still be added. An archived copy of the scene's page (from the [Wayback Machine](https://web.archive.org/){:target="_blank"}, for example) is almost always the best source, and may be used as the studio link. An archive of any other page (home page, tour page, performer profile, list of scenes, etc.) should only be mentioned in the edit comment. If no archived page can be found, information may be taken from third party databases instead. Remember to add the [Missing or Removed](https://stashdb.org/tags/22384646-7809-48e9-b96b-bc00b855a20d){:target="_blank"} tag to scenes that are no longer available.
 
 ## Duplicate Scenes
 
@@ -139,7 +143,40 @@ Use the [creator's studio](/studios/generic-actions/create.md#amateur-studios) a
 
 A scene entry can represent a full movie, but only when the studio itself sells or offers the full movie as one digital download. This is rare today: most studios release individual web scenes instead. As with any scene, a movie that is only available from third party retailers or databases is [not eligible](#eligible-scenes).
 
-JAV releases are the main exception in practice, since they are almost always released as full movies rather than split scenes.
+JAV releases are the main exception in practice, since they are almost always released as full movies rather than split scenes. Please see [JAV Scenes](#jav-scenes) for where to source them from.
+
+## JAV Scenes
+
+#### Guideline
+
+{==
+
+**JAV scenes should link to the studio's own page where possible, with r18.dev as the fallback, and never to tertiary databases.**
+
+==}
+
+#### Explanation
+
+JAV is an exception to several other guidelines on StashDB:
+
+- [Eligible Scenes](#eligible-scenes): r18.dev may be used when the studio's website does not have the release
+- [Full Movie Entries](#full-movie-entries): JAV is almost always released as full movies, and these are allowed
+- [JAV Titles](/scenes/details/title.md#jav-titles): the release's code is used as the title
+- [JAV Descriptions](/scenes/details/details.md#jav-descriptions): the translated title is used as the description
+- [JAV Studio Codes](/scenes/details/studio-code.md#jav-studio-codes): the same code is used as the studio code
+- [JAV Names](/performers/personal-information/name.md#jav-names): performer names follow their own rules for order and spelling
+
+As with any other scene the studio's own page for the release is the preferred source for all metadata. Many JAV releases are only sold through FANZA, however, which is geoblocked outside Japan. StashDB's contributors are spread around the world and most of its reviewers speak English, so they need a source they can open and read for themselves. [r18.dev](https://r18.dev/){:target="_blank"} mirrors FANZA's metadata in English and is available everywhere, so it is accepted as a fallback when there is no studio page.
+
+Tertiary databases like JAV Library and JAV Guru are not valid sources for StashDB, and links to them are forbidden in submissions. Besides copying their metadata from elsewhere, these sites often offer magnet links or other ways to pirate the videos they list.
+
+#### Guidance
+
+If there is no community scraper for the studio's website, use the R18.dev scraper from the [community scrapers](https://github.com/stashapp/CommunityScrapers){:target="_blank"} repository. Community scrapers also exist for JAV Library and JAV Guru, but those are for Stash users' own libraries: their results should not be submitted to StashDB.
+
+If you used any source other than the studio's website or r18.dev, say so in the [edit comment](/edits/index.md#edit-comments) of your Create Scene edit. Scenes whose only source is a tertiary database will be rejected.
+
+StashDB's JAV metadata is in English. If you want the original Japanese metadata for your own JAV collection, we encourage you to use [JAVStash](https://docs.stashapp.cc/metadata-sources/stash-box-instances/#javstash){:target="_blank"}, a separate stash-box focused on JAV and its original metadata in Japanese.
 
 ## Split Movie Scenes
 

@@ -13,6 +13,16 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## JAV Studio Codes
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**JAV scenes use the release's code as their studio code, the same code used as their title.**
+
+==}
+
+#### Explanation
+
+Every JAV release has a code made of a label prefix and a number, such as `ABC-123`. It is used both as the scene's [title](title.md#jav-titles) and as its studio code, so that the code can be searched for and matched like any other studio code.

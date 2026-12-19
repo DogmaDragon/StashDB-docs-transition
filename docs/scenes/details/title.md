@@ -27,6 +27,10 @@ Guidelines follow a particular format, separating information into a few differe
 
 Original scene titles provided by the official studio website are always the preferred scene title. Scene titles that have been modified by the studio after its original release should not be used as the scene title on StashDB.
 
+!!! warning "Exceptions"
+
+    - [JAV titles](#jav-titles) use the release's code instead, please see the linked guideline for more details
+
 
 ## Correcting Scene Titles
 
@@ -56,3 +60,21 @@ Even when the studio title has obvious grammatical or typographical errors, it s
 #### Explanation
 
 Some studios offer multiple language options on their official website. In these situations, the English versions of scene titles and descriptions are preferred for StashDB. If there is no official English translation available, the next best option is the original language.
+
+!!! warning "Exceptions"
+
+    - [JAV titles](#jav-titles) use the release's code instead, please see the linked guideline for more details
+
+## JAV Titles
+
+#### Guideline
+
+{==
+
+**JAV scenes use the release's code as their title, such as `ABC-123`.**
+
+==}
+
+#### Explanation
+
+JAV releases are identified by a code made of a label prefix and a number, such as `ABC-123`. These codes follow the same format across the whole industry, while English versions of JAV titles are usually machine translated and vary from source to source. Using the code as the title keeps every JAV scene on StashDB consistent and easy to search for.
