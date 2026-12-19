@@ -31,7 +31,7 @@ A larger difference usually means the file is from a different release of the sc
 
 !!! warning "Exceptions"
 
-    - Resolution variants of the same release from the same studio may differ by more than 5 seconds, such as the 4K files from the Naughty America network, which differ by about 7 seconds. These are still the same scene, please see [Duplicate Scenes](/scenes/generic-actions/create.md#duplicate-scenes) for more details
+    - Resolution and language variants of the same release from the same studio may differ by more than 5 seconds, such as the 4K files from the Naughty America network, which differ by about 7 seconds, or the Spanish versions of some Cum Louder scenes. These are still the same scene, please see [Duplicate Scenes](/scenes/generic-actions/create.md#duplicate-scenes) for more details
 
 #### Guidance
 

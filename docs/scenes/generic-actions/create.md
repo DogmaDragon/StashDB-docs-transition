@@ -35,6 +35,8 @@ Scenes should be scraped from that source with a scraper from the [community scr
 
 #### Guidance
 
+Use the page the scene was first released on. Some studios also publish trailers, teasers or copies of a scene on other pages of their site, and these are not separate scenes, see [Remasters, Redistributions, and Re-Releases](#remasters-redistributions-and-re-releases).
+
 If you could not use a community scraper, or had to fill in any information from somewhere other than the studio's website, say so in the [edit comment](/edits/index.md#edit-comments) of your Create Scene edit, along with where the information came from.
 
 If a scene is no longer available from the studio's website, or the website no longer exists, it can still be added. An archived copy of the scene's page (from the [Wayback Machine](https://web.archive.org/){:target="_blank"}, for example) is almost always the best source, and may be used as the studio link. An archive of any other page (home page, tour page, performer profile, list of scenes, etc.) should only be mentioned in the edit comment. If no archived page can be found, information may be taken from third party databases instead. Remember to add the [Missing or Removed](https://stashdb.org/tags/22384646-7809-48e9-b96b-bc00b855a20d){:target="_blank"} tag to scenes that are no longer available.
@@ -51,7 +53,7 @@ If a scene is no longer available from the studio's website, or the website no l
 
 #### Explanation
 
-Two scenes are exact duplicates when they have the same studio, the same release date, the same studio link and the same duration. Exact duplicates should always be rejected or removed.
+Two entries are duplicates when they represent the same release of a scene. They usually have the same studio, release date, studio link and duration, but not always: a studio can publish one release on several pages, such as a trailer or teaser page, a version in another language, or a copy on its tube site, and entries made from those pages are still duplicates of each other. Duplicates should always be rejected or removed.
 
 Scenes that look alike are often not duplicates at all: [remasters, redistributions and re-releases](#remasters-redistributions-and-re-releases) are separate scenes on StashDB, and mistaking them for duplicates is the most common reason a deletion is rejected.
 
@@ -59,7 +61,9 @@ Scenes that look alike are often not duplicates at all: [remasters, redistributi
 
 When removing a duplicate, keep the entry with the most unique fingerprints and fingerprint submissions.
 
-Accidental duplicates usually happen when a studio offers the same scene in several resolutions with different intros or outros. The files then have different durations and their pHashes do not match, so someone creates a second entry instead of matching the first. To fix this, submit a deletion for the entry with fewer fingerprints and link the entry you are keeping in the edit comment.
+Accidental duplicates usually happen when a studio offers the same scene in several resolutions or languages with different intros or outros. The files then have different durations and their pHashes do not match, so someone creates a second entry instead of matching the first. To fix this, submit a deletion for the entry with fewer fingerprints and link the entry you are keeping in the edit comment.
+
+To avoid creating one, check whether the scene already exists before submitting it, for example by filtering the performer's scenes by the studio or its network.
 
 ## Remasters, Redistributions, and Re-Releases
 
@@ -77,7 +81,7 @@ Accidental duplicates usually happen when a studio offers the same scene in seve
 - A **redistribution** is a release of a scene by a different network.
 - A **re-release** is a release of a scene again by the same network.
 
-Each of these is allowed as its own scene when it has its own page on a studio website. If a studio only changes the release date shown on an existing page to make an old scene look new, that is not a re-release and does not get a separate entry.
+Each of these is allowed as its own scene when the scene is actually released again, with its own page on a studio website. Extra pages for the same release are not re-releases: trailer and teaser pages, versions in other languages, and copies on the studio's own tube site all belong to the original release, and should be added as links to that scene rather than as new entries. Neither is a studio changing the release date shown on an existing page to make an old scene look new. For an example of a studio that does all of this, see the [write-up for Cum Louder](https://discourse.stashapp.cc/t/cum-louder/2599){:target="_blank"}.
 
 #### Guidance
 
