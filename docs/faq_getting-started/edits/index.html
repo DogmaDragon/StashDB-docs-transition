@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting...</title>
+<link rel="canonical" href="../../../faq/#editors">
+<script>
+var anchors = {
+ "losing-edit-access": "../../../moderation/enforcement/",
+ "updating-edits": "../../../faq/#how-do-i-update-my-pending-edit",
+ "cancelling-edits": "../../../faq/#how-do-i-cancel-my-pending-edit",
+ "voting": "../../../faq/#how-many-votes-approves-or-rejects-an-edit",
+ "asking-for-votes": "../../../edits/#asking-for-votes",
+ "edit-comments": "../../../edits/#edit-comments",
+ "low-effort-submissions": "../../../edits/#low-effort-submissions",
+ "bulk-edits": "../../../edits/#bulk-edits"
+};
+var fallback = "../../../faq/#editors";
+var hash = location.hash.slice(1);
+location.replace(anchors[hash] || (hash && fallback.indexOf("#") < 0 ? fallback + "#" + hash : fallback));
+</script>
+<meta http-equiv="refresh" content="0; url=../../../faq/#editors">
+</head>
+<body><a href="../../../faq/#editors">This page has moved.</a></body>
+</html>
