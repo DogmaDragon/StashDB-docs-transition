@@ -101,7 +101,11 @@ Amateur scenes are organized by creator, not by platform: each creator is their 
 
 #### Guidance
 
-Scrape the scene from every platform it was posted to and combine the results: use the earliest release date, the highest resolution cover image, and the most complete title and description.
+Scrape the scene from every platform it was posted to. Use the earliest release date and the highest resolution cover image from any of them.
+
+For the title, always pick one platform's title rather than combining several. If the titles differ, use the earliest one. Some platforms force creators to censor or change their titles, for example replacing "mommy" with "stepmommy": if another platform (or the video itself) shows the original wording, use that title instead. Take the description from the same page as the title.
+
+Leave out clutter that describes the file rather than the scene, such as "4K", "HD" or "1080p": the scene is the same whatever resolution a user's copy is.
 
 ## Clip Platform Scenes
 
