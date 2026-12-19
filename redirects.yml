@@ -79,7 +79,7 @@ docs/faq_getting-started/stashdb:
         what-makes-stashdb-better: faq/index.md#what-makes-stashdb-better
         whats-a-phash: faq/index.md#whats-a-phash
         whats-a-stashid: faq/index.md#whats-a-stashid
-        unconfirmed-guidelines: faq/index.md#what-are-unconfirmed-guidelines
+        unconfirmed-guidelines: faq/index.md#why-are-guidelines-written-that-way
         guideline-proposals: guides/guideline-proposals.md
         backlog-spreadsheet: faq/index.md#where-do-i-report-mis-matched-fingerprints
         ad-blockers: faq/index.md#why-do-some-images-on-stashdb-appear-broken
@@ -98,7 +98,7 @@ docs/faq_getting-started/stashdb/guideline-proposals:
 docs/faq_getting-started/stashdb/joining-discord-and-matrix:
     to: guides/joining-discourse-and-discord.md
 docs/faq_getting-started/stashdb/unconfirmed-guidelines:
-    to: faq/index.md#what-are-unconfirmed-guidelines
+    to: faq/index.md#why-are-guidelines-written-that-way
 docs/faq_getting-started/stashdb/using-stashdb:
     to: getting-started/using-stashdb.md
 docs/faq_getting-started/stashdb/what-is-stashdb:

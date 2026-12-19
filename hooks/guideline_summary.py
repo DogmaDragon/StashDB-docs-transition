@@ -12,11 +12,6 @@ from markdown.extensions.toc import slugify
 from mkdocs.structure.pages import Page
 
 MARKER = "<!-- guideline-summary -->"
-UNCONFIRMED_ICON = ':material-progress-question:{ title="Unconfirmed guideline" }'
-UNCONFIRMED_LEGEND = (
-    f"{UNCONFIRMED_ICON} Unconfirmed guideline: editors are still expected to "
-    "follow it, but its wording has not been formally approved yet."
-)
 GUIDELINE = re.compile(
     r"^## +(?P<title>.+?)\n(?P<body>.*?)(?=^## |\Z)", re.MULTILINE | re.DOTALL
 )
@@ -37,11 +32,7 @@ def _guidelines(page):
     for match in GUIDELINE.finditer(source):
         sentence = SENTENCE.search(match["body"])
         if sentence:
-            yield (
-                match["title"].strip(),
-                sentence[1].strip(),
-                "Unconfirmed guideline" in match["body"],
-            )
+            yield match["title"].strip(), sentence[1].strip()
 
 
 def on_page_markdown(markdown, page, config, files):
@@ -50,7 +41,6 @@ def on_page_markdown(markdown, page, config, files):
 
     here = posixpath.dirname(page.file.src_uri)
     out = []
-    any_unconfirmed = False
     current_group = object()
     for group, other in _walk(page.parent.children):
         if other is page:
@@ -64,12 +54,8 @@ def on_page_markdown(markdown, page, config, files):
         rules = list(_guidelines(other))
         if not rules:
             out.append(f"| {topic} | *No written guideline yet* |")
-        for title, sentence, unconfirmed in rules:
+        for title, sentence in rules:
             anchor = slugify(title, "-")
-            flag = f" {UNCONFIRMED_ICON}" if unconfirmed else ""
-            any_unconfirmed |= unconfirmed
-            out.append(f"| {topic} | [{title}]({link}#{anchor}): {sentence}{flag} |")
+            out.append(f"| {topic} | [{title}]({link}#{anchor}): {sentence} |")
             topic = ""
-    if any_unconfirmed:
-        out = ["", UNCONFIRMED_LEGEND] + out
     return markdown.replace(MARKER, "\n".join(out) + "\n")

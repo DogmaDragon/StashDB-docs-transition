@@ -11,8 +11,6 @@ For studio guidelines covering different subjects, please see the sidebar to the
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Banned Studios
@@ -63,10 +61,6 @@ Creators must be verified by the platform, meaning it has checked their age, bef
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
 #### Explanation
 
 Older studios are currently allowed on StashDB only in limited circumstances. Studios and scenes that pre-date digital distribution where content is only available as rips of home video releases or third party resellers are not allowed on StashDB at this time. This includes content that can only be sourced from marketplaces that sell digital scenes and movies like Adult DVD Empire or Hot Movies. At this time, all professional scenes and studios must be available digitally from an official studio website or network. The reasoning for this is due to a desire to move slowly with this content, so it may change in the future. Please also see our policy on [full movie scene entries](/scenes/generic-actions/create.md#full-movie-entries).
@@ -80,10 +74,6 @@ Older studios are currently allowed on StashDB only in limited circumstances. St
 **Only allowed from professional studios, not independent content creators.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 

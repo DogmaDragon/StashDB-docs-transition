@@ -11,8 +11,6 @@ For scene guidelines covering different subjects, please see the sidebar to the 
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Preferred Production Dates
@@ -24,10 +22,6 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 **Only for the date the scene was filmed, and only when there's a reason to add it.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 

@@ -111,18 +111,6 @@ However, be aware that any edit you've voted ABSTAIN on will start triggering no
 
 Finally, any previous YES or NO votes on an [updated edit]() will be reverted to ABSTAIN. This is used to reset the vote total after a pending edit is changed. By default, this will also trigger a notification within StashDB, prompting voters to review the changes before voting again.
 
-### What are "unconfirmed" guidelines?
-
-Many of this guidelines on this website will include the following message:
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
-This just means the language has not been formally approved yet. Instead, each one represents a working consensus developed organically between contributors over time.
-
-Editors are still expected to follow and enforce these unconfirmed guidelines, but should know that they are subject to change in the near future. Continually violating them may still result in the [removal of edit access](LINKZ/faq_getting-started/edits/moderation-enforcement/).
-
 ### Why are guidelines written that way?
 
 Each guideline is broken down into the following sections:
@@ -135,13 +123,7 @@ Each guideline is broken down into the following sections:
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
-The short statements highlighted in blue represent the official guideline itself. Changes to its language require an [official approval process](LINKZ) for all confirmed guidelines.
-
-The message inside the green box is sometimes included underneath it. While not officially approved, [unconfirmed guidelines](#what-are-unconfirmed-guidelines) are written by admins to reflect a well-established consensus. Editors are still expected to follow and enforce them.
+The short statements highlighted in blue represent the official guideline itself. Admins may reword a guideline to make it clearer, but changing what it means requires an [official approval process](LINKZ).
 
 #### Explanation
 

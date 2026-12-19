@@ -11,8 +11,6 @@ For scene guidelines covering different subjects, please see the sidebar to the 
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Eligible Scenes
@@ -24,10 +22,6 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 **Scenes must be sourced from the studio's own website using a community scraper, and any exception must be explained in the edit comment.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -50,10 +44,6 @@ If a scene is no longer available from the studio's website, or the website no l
 **No exact duplicates, prefer to keep entries with more fingerprints.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -101,10 +91,6 @@ Also add the [Remaster](https://stashdb.org/tags/faf494d6-9092-4dd5-86d7-0978c59
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
 #### Explanation
 
 Amateur scenes are organized by creator, not by platform: each creator is their own [studio](/studios/generic-actions/create.md#amateur-studios). The same scene posted to ManyVids, Clips4Sale and IWantClips is therefore a single scene on StashDB, with a link to each platform.
@@ -122,10 +108,6 @@ Scrape the scene from every platform it was posted to and combine the results: u
 **Must be original scenes made and uploaded by verified creators.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -153,10 +135,6 @@ Use the [creator's studio](/studios/generic-actions/create.md#amateur-studios) a
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
 #### Explanation
 
 A scene entry can represent a full movie, but only when the studio itself sells or offers the full movie as one digital download. This is rare today: most studios release individual web scenes instead. As with any scene, a movie that is only available from third party retailers or databases is [not eligible](#eligible-scenes).
@@ -172,10 +150,6 @@ JAV releases are the main exception in practice, since they are almost always re
 **Scenes split from movies are only allowed when offered by the studio's own website, not third party storefronts.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 

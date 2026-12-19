@@ -11,8 +11,6 @@ For performer guidelines covering different subjects, please see the sidebar to 
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Performer Aspect Ratio
@@ -24,10 +22,6 @@ Some guidelines will have an "unconfirmed" label inside a green callout box. Whi
 **2:3 ratio is preferred for vertical (portrait) images.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -42,10 +36,6 @@ Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. Fo
 **Images greater than 1280px will be automatically downscaled, "low quality" images may be rejected or removed.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -89,10 +79,6 @@ There is no hard rule regarding watermarks and logos in performer images, but it
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
 #### Explanation
 
 Images that contain multiple people should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove unwanted subjects with your choice of image editing software.
@@ -106,10 +92,6 @@ Images that contain multiple people should be removed as "low quality" if better
 **Images with explicit sex acts should be cropped if possible, rejected or removed if better images are available.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
@@ -138,10 +120,6 @@ Images that contain explicit or extreme BDSM practices should be removed as "low
 **Performer images must be static, animated images are not allowed at this time.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 

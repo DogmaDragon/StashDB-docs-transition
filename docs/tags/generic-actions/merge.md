@@ -11,8 +11,6 @@ For tag guidelines covering different subjects, please see the sidebar to the le
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Tag Merge Targets
@@ -43,10 +41,6 @@ Often it will be the only "sorted" tag in your merge with a category and/or defi
 **"Sorted" tags (already has category/description) shouldn't be considered eligible to be deleted or merged. Ask on Discord first if you think you've found an exception.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 

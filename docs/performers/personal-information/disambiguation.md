@@ -11,8 +11,6 @@ For performer guidelines covering different subjects, please see the sidebar to 
 
 Guidelines follow a particular format, separating information into a few different sections and sometimes callout boxes. For more details, please see [this section](/faq/index.md#why-are-guidelines-written-that-way) of the FAQ.
 
-Some guidelines will have an "unconfirmed" label inside a green callout box. While the language has not been officially approved yet, editors are still expected to follow and enforce these unconfirmed guidelines. Please see [this section](/faq/index.md#what-are-unconfirmed-guidelines) of the FAQ for more information.
-
 ---
 
 ## Disambiguating Shared Names
@@ -45,10 +43,6 @@ For help with choosing a unique descriptor to use as a disambiguation, please se
 
 ==}
 
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
-
 #### Explanation
 
 While we try to keep primary names unique, sometimes a single word name like `Jane` or `John` is unavoidable. Maybe they're best known as the single name, or maybe they've only ever used that single name. (Please see [Preferred Names](name.md#preferred-names) for guidance on choosing a performer's primary name.) Regardless, single-name performers must be disambiguated to avoid confusion. This is true even if there are no other performers currently known to share that name on StashDB or elsewhere.
@@ -68,10 +62,6 @@ For help with choosing a unique descriptor to use as a disambiguation, please se
 **No standardized format, but a combination of career dates and some unique characteristic should work for most performers.**
 
 ==}
-
-!!! tip ""
-
-    Unconfirmed guideline, subject to change pending formal approval.
 
 #### Explanation
 
