@@ -19,13 +19,13 @@ Guidelines follow a particular format, separating information into a few differe
 
 {==
 
-**Original official descriptions are preferred.**
+**Scenes use the official description they had when first published.**
 
 ==}
 
 #### Explanation
 
-Original descriptions provided by the official studio website are always the preferred scene description. Descriptions that have been modified by the studio after its original release should not be used in the details field on StashDB.
+The preferred description is the one the studio's website gave the scene when it was first published. If the studio has changed the description since then, the original description is still used. For [remasters, redistributions and re-releases](/scenes/generic-actions/create.md#remasters-redistributions-and-re-releases), this means the description that release was first published with, not the description of an earlier release.
 
 !!! warning "Exceptions"
 
@@ -34,6 +34,8 @@ Original descriptions provided by the official studio website are always the pre
 #### Guidance
 
 If the studio does not have a unique description for the scene, the details field should be left blank. Auto-generated placeholder descriptions provided by the studio (sometimes referred to as "boilerplate" descriptions) are not considered unique and should not be included. Descriptions provided by a source other than the official studio should also not be included.
+
+If the studio has changed a description, an archived copy of the scene's page from the [Wayback Machine](https://web.archive.org/){:target="_blank"} will usually show the original. Link the archive in the [edit comment](/edits/index.md#edit-comments) so that voters can check it.
 
 
 ## Correcting Scene Descriptions
@@ -48,7 +50,7 @@ If the studio does not have a unique description for the scene, the details fiel
 
 #### Explanation
 
-Even when the studio description has obvious grammatical or typographical errors, it should be preserved as it originally appeared. This includes misspellings, incorrect punctuation, odd capitalization, etc. However, exceptions can be made for obvious technical errors introduced by a bad scrape or website update. This includes encoding errors on special characters, obvious glitches with whitespace, visible HTML tags instead of line breaks, etc.
+Even when the studio's description has obvious errors, it should be kept exactly as it appeared: misspellings, incorrect punctuation, odd capitalization and so on. Only obvious technical errors introduced by a bad scrape or a website update should be fixed, such as special characters that were encoded incorrectly, glitches in whitespace, or HTML tags showing instead of line breaks.
 
 
 ## Preferred Description Language
@@ -57,13 +59,15 @@ Even when the studio description has obvious grammatical or typographical errors
 
 {==
 
-**English description are preferred when provided by official website.**
+**English descriptions are preferred when provided by the official website.**
 
 ==}
 
 #### Explanation
 
-Some studios offer multiple language options on their official website. In these situations, the English versions of scene titles and descriptions are preferred for StashDB. If there is no official English translation available, the next best option is the original language.
+Some studios offer their website in several languages. In these situations, the studio's English description is preferred for StashDB. If the studio has no English description, the description in the original language is used.
+
+Editors should never translate a description themselves, whether by hand or with a machine translation. Record what the studio published, not what you think it should say.
 
 !!! warning "Exceptions"
 
