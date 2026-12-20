@@ -49,7 +49,7 @@ Just because a name is "public" does not make it eligible for StashDB. For examp
 1. Professional credits from non-adult mainstream performances
 1. Professional credits or bylines as a writer or author
 
-Practically, sourcing your aliases from reputable databases (IAFD, TPDB, Indexxx, Data18, etc.), verified accounts on adult platforms (Pornhub, ManyVids, OnlyFans, etc.), or directly from a scene/studio should all be safe.
+Practically, sourcing your aliases from reputable databases (IAFD, Indexxx, Data18, etc., see [Which sources can I trust?](/faq/index.md#which-sources-can-i-trust)), verified accounts on adult platforms (Pornhub, ManyVids, OnlyFans, etc.), or directly from a scene/studio should all be safe.
 
 Other sources will require more care. IMDB, Babepedia, Wikipedia, and FreeOnes are all known to list non-eligible aliases. Often these are suspected to be legal names, but FreeOnes in particular has a habit of making up names by combining two aliases together. Please see [Suspicious Aliases](#suspicious-aliases) for more information.
 
