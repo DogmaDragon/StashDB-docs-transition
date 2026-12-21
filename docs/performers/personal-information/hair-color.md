@@ -3,7 +3,7 @@ title: Performer Hair Color
 hide:
 ---
 
-# Performer xxx
+# Performer Hair Color
 
 Guidelines relating to the color of a performer's hair are listed below, roughly sorted by importance. Individual guidelines are also listed in the right-hand sidebar for quick navigation.
 
@@ -13,6 +13,18 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Visual Evidence
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Hair color is the color most often seen in the performer's scenes and galleries.**
+
+==}
+
+#### Explanation
+
+Studio and database profiles often list a hair color that doesn't match the performer. What can be seen in their scenes and galleries takes precedence over any written source.
+
+Many performers dye their hair during their career, so use the color they have most often. A performer who changes it often enough that no single color stands out is set to `Various`.

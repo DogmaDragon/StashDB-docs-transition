@@ -13,6 +13,16 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Visual Evidence
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Eye color is taken from how the performer looks in their scenes and galleries.**
+
+==}
+
+#### Explanation
+
+Studio and database profiles occasionally list an eye color that doesn't match the performer. What can be seen in their scenes and galleries takes precedence over any written source.
