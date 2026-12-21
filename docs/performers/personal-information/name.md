@@ -19,21 +19,17 @@ Guidelines follow a particular format, separating information into a few differe
 
 {==
 
-**Must be an official adult credit, following same eligibility requirements as performer aliases.**
+**Must be an official adult credit, with the same requirements as aliases.**
 
 ==}
 
 #### Explanation
 
-A performer's primary name must have been used as an official credit in adult content. In other words, primary names have the same eligibility requirements as performer aliases. While there are notable exceptions for performers who don't use stage names, in short…
+A performer's primary name must have been used as an official credit in adult content, exactly like an alias. Please see [Eligible Aliases](aliases.md#eligible-aliases) for the full requirements, including the rare performers whose stage name is also their legal name.
 
 !!! danger
 
-    **Legal names and birth names are not allowed anywhere on StashDB**.
-
-#### Guidance
-
-This standard is explained in more detail in the guideline for [Eligible Aliases](aliases.md#eligible-aliases).
+    **Legal names and birth names are not allowed anywhere on StashDB. Any suspicious names in the database should be [reported to StashDB's admins](https://discourse.stashapp.cc/g/stashdb_admins){:target="_blank"} for removal.**
 
 
 ## Preferred Names
@@ -42,40 +38,34 @@ This standard is explained in more detail in the guideline for [Eligible Aliases
 
 {==
 
-**Most popular aliases take precedence, but unique names are preferred in the case of a tie.**
+**Use the most popular eligible alias, with the most unique one as the tiebreaker.**
 
 ==}
 
 #### Explanation
 
-We want to use primary names that communicate as clearly as possible who this performer is. That means we want to choose an alias that can be easily recognized at a glance for as many users as possible, but avoid aliases that could be easily confused with someone else.
-
-In other words, we have to consider both *popularity* and *uniqueness*. Of course, performers often have many aliases to choose from, so it won't always be obvious how best to determine and weigh these two characteristics. Many decisions will ultimately rely on an editor's read of the particular situation. In general, consider popular usage first, then select the most unique alias left to break any ties.
-
-It's also important to note that primary names are only eligible if they've been used as an official adult credit, following the same requirements as [Eligible Aliases](aliases.md#eligible-aliases). Other than that, there aren't any hard rules to follow, but there are a few different factors to take into consideration.
+The primary name should tell as many users as possible at a glance who the performer is, without being easily confused with someone else. That means weighing *popularity* first and *uniqueness* second. There are no hard rules for weighing them, so many decisions come down to the editor's judgement.
 
 !!! warning "Exceptions"
 
-    - [JAV names](#jav-names) follow their own unique rules regarding spelling and order, please see the linked guideline for more details
+    - [JAV names](#jav-names) follow their own rules for spelling and order, please see the linked guideline for more details
 
 #### Guidance
 
-Any aliases that are significantly more popular than the others should take precedence. Sometimes this is obvious, particularly for more famous performers who have only used one alias with any consistency or frequency. If that's the case, then there's no need to think too hard about it. Just make sure to add a [Disambiguation](disambiguation.md) when necessary.
+If one alias is clearly more popular than the others, use it. This is often obvious for well-known performers who have used one alias far more than any other.
 
-But if there is no obvious answer, consider the following questions: 
+If there is no obvious choice, narrow down the options with these questions:
 
-- What's the most frequently used alias, both per scene and per studio?
-- What's the most commonly used alias on other databases?
-- What's the most famous/popular alias among fans?
-- What was the performer's preferred alias most recently?
+- Which alias has the performer preferred most recently?
+- Which alias is used most often, both per scene and per studio?
+- Which alias do other databases use most often?
+- Which alias is best known among fans?
 
-Use these questions to try to narrow down the field of options. If there's a single alias rising above the rest, great. Use that one. If not, uniqueness should be used as the tiebreaker.
+A performer who has rebranded should usually have their new name, even if the old one has more scenes so far. They will most likely make the majority of their scenes under the new name, and new scenes that credit the primary name don't need a [scene alias](/scenes/details/performers.md#preferred-scene-aliases).
 
-Hopefully you've been able to shrink your options down to just a few aliases that seem about as popular as each other. Or maybe you haven't been able to eliminate any options at all yet. Either way, the next step is the same. Any unique aliases that do not require a disambiguation take precedence.
+If several aliases are still about as popular as each other, prefer one that is unique and needs no [disambiguation](disambiguation.md). Avoid common single-word names like "Jane" or "John" whenever possible, and names with a last initial like "Jane D." are not much better. A name with more than one word is usually better, but a quick search will show whether other performers already use it.
 
-In particular, common single-word names like "Jane" or "John" should be avoided whenever possible, and any that add a last initial like "Jane D." aren't much better. Ideally you want an alias with more than one word, but even that doesn't guarantee uniqueness. A quick search should find any performers using the same name.
-
-But after all of that, sometimes a non-unique name is the only option left. That's fine. Just make sure to add a [Disambiguation](disambiguation.md).
+Sometimes a name that is not unique is the only option left. In that case, use it and add a [disambiguation](disambiguation.md).
 
 !!! quote "Examples"
 
@@ -90,7 +80,7 @@ But after all of that, sometimes a non-unique name is the only option left. That
         - *Uniqueness serves as tiebreaker over other equally popular aliases*
 
     :x: **`Anjelica`**
-    :   - *Popular alias, used in the most scenes according to [Indexxx](https://www.indexxx.com/m/anjelica-1), used as primary name in several databases*
+    :   - *Popular alias, used in the most scenes according to [Indexxx](https://www.indexxx.com/m/anjelica-1){:target="_blank"}, used as primary name in several databases*
         - *Not significantly more popular than `Krystal Boyd`, loses tiebreaker as significantly less unique*
 
     :x: **`Anjelica Abby` / `Slim Anya` / `Masha Roofkina`**
@@ -108,33 +98,30 @@ But after all of that, sometimes a non-unique name is the only option left. That
 
 #### Explanation
 
-JAV performers often have their names ordered in three different ways: Western order (GivenName FamilyName) with Latin characters, Japanese order (FamilyName GivenName) with Latin characters, and Japanese order with Japanese characters. Different sources will prefer different spellings.
+A JAV performer's name can be written in three ways: in Western order (given name, family name) with Latin characters, in Japanese order (family name, given name) with Latin characters, and in Japanese order with Japanese characters. Different sources prefer different ones.
 
-For StashDB, we prefer the Western order with Latin characters for all JAV performers as the primary name, matching the formatting of our non-JAV performers. This also makes things simpler for crossover performers who have worked in both Western and JAV productions. Names in the reverse order should always be included as aliases.
+StashDB uses the Western order with Latin characters as the primary name, matching the format of every other performer. This also keeps the name the same for performers who have worked in both JAV and Western productions. The other two forms should always be added as aliases.
 
-To give an example, we use the primary name [Marica Hase](https://stashdb.org/performers/d4f1a54f-ddc7-4f50-a356-d417802cab1c){:target="_blank"} on StashDB. She has done many Western scenes after starting on the JAV side of things, but her primary name is the same regardless of whether she's considered a JAV performer or a Western performer: `Marica Hase`. Alternate spellings `Hase Marica` and `はせまりか` are included as aliases. All three are the same name, just spelled three different ways following three different formats.
+For example, [Marica Hase](https://stashdb.org/performers/d4f1a54f-ddc7-4f50-a356-d417802cab1c){:target="_blank"} started in JAV and later made many Western scenes, and their primary name is `Marica Hase` either way. `Hase Marica` and `はせまりか` are added as aliases: all three are the same name, written in three different formats.
 
 !!! warning "Exceptions"
 
-    - An alternate Latin spelling can still take precedence if it's a significantly more popular alias for that performer, please see the [Preferred Names](#preferred-names) guideline above and the **Guidance** section below for more details
+    - A different Latin spelling can still be the primary name if it is clearly the more popular alias, please see [Preferred Names](#preferred-names) and the **Guidance** section below for more details
 
 #### Guidance
 
-The same [guidelines for picking a primary name](#preferred-names) apply equally to JAV and Western performers. However, JAV performers may also have the same name spelled in various ways following various different conventions for using Latin characters.
+The [Preferred Names](#preferred-names) guideline applies to JAV performers too, but a JAV name can also be romanized in several ways. By default, use simplified Hepburn romanization, which avoids double vowels like `oo` or `uu` and diacritics like `ō` or `ū`. This is also the spelling used by [X/s List](https://xslist.org/en){:target="_blank"}, one of the few remaining JAV databases in English.
+A different romanization may be used instead if it is the most commonly used spelling or is known to be the performer's own preference. For all but the most popular performers this is hard to find out without speaking Japanese, so simplified Hepburn is a safe default that needs no further research.
 
-Typically, StashDB prefers the use of a simplified Hepburn romanization for primary names which avoids the use of double vowels like `oo` or `uu` as well as diacritic marks like `ō` or `ū`. This is also the same spelling preferred by [X/s List](https://xslist.org/en){:target="_blank"} which is one of the only remaining JAV databases in English.
+For example, [Yu Shinoda](https://stashdb.org/performers/8465400a-eb3c-4c3f-a78f-09d7541cf27d){:target="_blank"} is preferred over `Yuu Shinoda` or `Yū Shinoda`. When creating the performer, this is a safe first choice: it has no double vowels or diacritics, and matches the spelling on [X/s List](https://xslist.org/en/model/13.html){:target="_blank"}.
 
-However, an exception may be allowed on a case-by-case basis if a particular romanization for their name that does not follow this convention is the most commonly used or is known to be the performer's preferred spelling. Again, these are the [same guidelines](#preferred-names) for choosing alternate spellings of Western performer names and they still apply here as well. But due to the difficulty for non-Japanese speakers to determine this for all but the most popular Japanese performers, using the simplified Hepburn spelling as the default should cover most JAV performers without requiring additional research.
-
-As another example, we prefer the spelling of [Yu Shinoda](https://stashdb.org/performers/8465400a-eb3c-4c3f-a78f-09d7541cf27d){:target="_blank"} as the primary name instead of `Yuu Shinoda` or `Yū Shinoda`. If we were creating this performer for the first time, this would be a safe first assumption because it avoids using double vowels or diacritic marks and matches the spelling used on [X\s List](https://xslist.org/en/model/13.html){:target="_blank"}.
-
-If we really wanted to dig deeper (which isn't required for an initial creation and is only possible because she's a popular performer), we'd find different romaji spellings used on [Minnano-AV](http://www.minnano-av.com/actress504478.html){:target="_blank"}, [IMDB](https://www.imdb.com/name/nm6193437/){:target="_blank"}, [Wikidata](https://www.wikidata.org/wiki/Q11603788){:target="_blank"}, and even her own [Instagram](https://www.instagram.com/yuu_shinoda){:target="_blank"}. But since [her agency](http://www.t-powers.co.jp/official/talent/%e7%af%a0%e7%94%b0%e3%82%86%e3%81%86/){:target="_blank"}, [Twitter](https://twitter.com/yu_shinoda){:target="_blank"}, [IAFD](https://www.iafd.com/person.rme/perfid=yushinoda/gender=f/yu-shinoda.htm){:target="_blank"}, [FreeOnes](https://www.freeones.com/yu-shinoda){:target="_blank"}, and [Babepedia](https://www.babepedia.com/babe/Yu_Shinoda){:target="_blank"} all use `Yu Shinoda`, that remains the preferred option because it appears to be her own preferred romanization as well as the most commonly used spelling for English language databases. All other spellings that can be found should be used as aliases instead.
+Digging deeper, which is not required when creating a performer, turns up other spellings on [Minnano-AV](http://www.minnano-av.com/actress504478.html){:target="_blank"}, [IMDB](https://www.imdb.com/name/nm6193437/){:target="_blank"}, [Wikidata](https://www.wikidata.org/wiki/Q11603788){:target="_blank"}, and even the performer's own [Instagram](https://www.instagram.com/yuu_shinoda){:target="_blank"}. But [their agency](http://www.t-powers.co.jp/official/talent/%e7%af%a0%e7%94%b0%e3%82%86%e3%81%86/){:target="_blank"}, [Twitter](https://twitter.com/yu_shinoda){:target="_blank"}, [IAFD](https://www.iafd.com/person.rme/perfid=yushinoda/gender=f/yu-shinoda.htm){:target="_blank"}, [FreeOnes](https://www.freeones.com/yu-shinoda){:target="_blank"} and [Babepedia](https://www.babepedia.com/babe/Yu_Shinoda){:target="_blank"} all use `Yu Shinoda`, so it remains the primary name: it appears to be the performer's own preferred romanization, and is the most common spelling in English-language databases. Every other spelling found should be added as an alias.
 
 !!! quote "Examples"
 
     :white_check_mark: **[Marica Hase](https://stashdb.org/performers/d4f1a54f-ddc7-4f50-a356-d417802cab1c){:target="_blank"}**
     :   - *Most popular name and spelling, Western order, and simplified Hepburn romanization*
-        - *Preferred name does not change whether she's considered primarily a JAV or Western performer*
+        - *Primary name stays the same whether they're considered primarily a JAV or Western performer*
 
     :x: **`はせまりか`**
     :   - *Does not use Latin characters*
@@ -161,7 +148,7 @@ If we really wanted to dig deeper (which isn't required for an initial creation 
 
 #### Explanation
 
-Diacritics are the marks added above or below a letter to indicate a difference in pronunciation. Two common examples are the acute ( ◌́ ) and the grave ( ◌̀ ). The primary name of a performer may include any of these diacritical marks but the same name without any diacritics will need to be included as an alias. This makes it easier to find them in search results.
+Diacritics are the marks added above or below a letter to show a difference in pronunciation, such as the acute ( ◌́ ) and the grave ( ◌̀ ). A primary name may include them, but the same name without diacritics must then be added as an alias, so that the performer can be found by searching for either spelling.
 
 !!! warning "Exceptions"
 
@@ -169,15 +156,15 @@ Diacritics are the marks added above or below a letter to indicate a difference 
 
 #### Guidance
 
-Please be aware that the same considerations explained in [Preferred Names](#preferred-names) still apply here. A name without diacritical marks may still be preferrable as the primary if it's by far the most commonly used spelling for that performer, for example. If that's the case, the version with diacritics should still be included as an alias, assuming it's [eligible](aliases.md#eligible-aliases).
+[Preferred Names](#preferred-names) still applies: if the spelling without diacritics is by far the most common one for a performer, it should be the primary name instead. The spelling with diacritics is then added as an alias, as long as it is [eligible](aliases.md#eligible-aliases).
 
 !!! quote "Examples"
 
     :white_check_mark: **[Vitória Vonteese](https://stashdb.org/performers/fbd10ce7-3209-4788-b84f-3a2ec1b19326){:target="_blank"}** 
-    :   - *Diacritic (ó) in her primary name, `Vitoria Vonteese` (no diacritics) included as an alias*
+    :   - *Diacritic (ó) in their primary name, `Vitoria Vonteese` (no diacritics) included as an alias*
 
     :white_check_mark: **[Yu Shinoda](https://stashdb.org/performers/8465400a-eb3c-4c3f-a78f-09d7541cf27d){:target="_blank"}** 
-    :   - *No diacritic (`u`) in her primary name, `Yū Shinoda` (`ū`) included as an alias*
+    :   - *No diacritic (`u`) in their primary name, `Yū Shinoda` (`ū`) included as an alias*
 
     :x: **`Yū Shinoda`**
     :   - *Spelling with diacritic (`ū`) is less popular than `Yu Shinoda`, not a [preferred primary name](#preferred-names)*
