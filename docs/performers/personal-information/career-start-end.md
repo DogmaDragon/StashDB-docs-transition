@@ -13,6 +13,35 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Career Start
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**The career start is the year the performer first worked as an adult entertainer.**
+
+==}
+
+#### Explanation
+
+This is the year they started performing, which may be earlier than their first scene on StashDB: their earliest work could be content that isn't eligible for StashDB at this time, like physical releases, classic movies or magazine spreads.
+
+
+## Career End
+
+#### Guideline
+
+{==
+
+**The career end is the year the performer stopped producing new content, and is only added once they have retired.**
+
+==}
+
+#### Explanation
+
+A performer's scenes can be redistributed and re-released for years after they retire. These releases don't move the career end: it stays the year they stopped producing new content.
+
+Performers sometimes come out of retirement. When they do, the career end is removed.
+
+The same rule applies to the years in a [disambiguation](disambiguation.md#disambiguation-formatting).
