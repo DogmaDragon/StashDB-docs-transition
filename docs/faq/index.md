@@ -192,9 +192,9 @@ There have been proposals to split these problem entries into multiple performer
 
 ### How does StashDB decide the order of performer images? Is there a way to manually rearrange them?
 
-Images are currently ranked by size. This means the vertical image (portrait orientation) with the largest resolution is shown first, with the rest in descending order. Any horizontal images (landscape orientation) come last, also descending in size. This means images that may be considered too small to be useful can be easily found toward the end of the line.
+Images are ranked by their [labels](/performers/images.md#performer-image-labels). StashDB's admins set a default order, which puts headshots first, and every user can set their own order in their StashDB account settings. That order is used everywhere you are signed in, including when Stash scrapes a performer with your API key, so the first image Stash imports is the one you prefer.
 
-There have been suggestions to instead sort performer images by popularity, allowing users to upvote and downvote individual images. That would allow us to collectively decide which one looks best as the primary image, but this method is not possible yet.
+Images without a label for the type you prefer are ranked after those with one. Images that are otherwise equal are sorted by whether a moderator has reviewed their labels, then by their date, newest first, and finally by shape, with vertical images before horizontal ones.
 
 ---
 

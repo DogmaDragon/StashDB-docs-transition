@@ -13,19 +13,91 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
+## Performer Image Selection
+
+#### Guideline
+
+{==
+
+**Only add images that clearly identify the performer, and choose a varied set of them.**
+
+==}
+
+#### Explanation
+
+Images on StashDB are there to help identify a performer, not to titillate or to provide a full gallery. A varied set does that best: different looks from throughout their career, such as different hair styles and colors, body types or ages, as well as different crops, views and states of dress. Images that show distinctive features, like [tattoos and piercings](tattoos-piercings.md), help as well.
+
+An image that doesn't clearly identify the performer should not be added at all. This includes close-ups of body parts with no distinguishing features, like a shot of just their butt and thighs, and faces so heavily distorted by filters that they no longer look like the performer. Images that look much the same as another image on the profile don't add anything either, and can be removed.
+
+A varied set also lets every user see the images they prefer. Users can rank the [image labels](#performer-image-labels) in their StashDB account settings, and labelled images are then shown in that order, both on StashDB and when scraping a performer into Stash. For example, a user who prefers nude full-body shots over headshots, the default top image, only has to change their settings.
+
+#### Guidance
+
+[Image labels](#performer-image-labels) make it easy to see what a profile already has: a profile with only headshots is missing a full-body image, for example. Any image you add must also meet the other guidelines on this page.
+
+## Number of Performer Images
+
+#### Guideline
+
+{==
+
+**A performer should have no more than 12 to 15 images.**
+
+==}
+
+#### Explanation
+
+A small, varied set of images is more useful than a large one: it's quicker to look through when identifying a performer, and leaves less to choose from when importing an image into Stash. Less is often more: a profile doesn't need to reach the limit. To add an image to a profile that is already full, replace one that is redundant or of lower quality.
+
+## Performer Image Labels
+
+#### Guideline
+
+{==
+
+**Image labels are optional, but must be correct when they are added.**
+
+==}
+
+#### Explanation
+
+Images can be labelled with their style, crop, view, posture and state of dress. Labels show at a glance which kinds of images a profile has and which are redundant, and they decide the order images are shown in.
+
+Like [tags](/tags/index.md), labels are only useful when they are accurate: no label is better than a wrong one. Leave a label out if you're not sure which one applies.
+
+## Performer Image Dates
+
+#### Guideline
+
+{==
+
+**Images can be dated, and every date must be sourced in the edit comment.**
+
+==}
+
+#### Explanation
+
+An image's date records when it is from, which shows how the performer looked at different points in their career. Dates can be entered as `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, so an image whose exact date is unknown can still be given the year or month it is from. Among otherwise equal images, newer ones are shown first.
+
+#### Guidance
+
+Say where every date comes from in the [edit comment](/edits/index.md#edit-comments), for example "taken from the gallery for the 2012 scene [Jynx Me](https://stashdb.org/scenes/f0efaaae-1e7f-42fa-9721-5d74e87e3e32){:target="_blank"}". When a date is approximate, also explain how it was worked out, such as the year a tattoo first appeared.
+
 ## Performer Aspect Ratio
 
 #### Guideline
 
 {==
 
-**2:3 ratio is preferred for vertical (portrait) images.**
+**Vertical images should have a 2:3 aspect ratio, and horizontal images 16:9.**
 
 ==}
 
 #### Explanation
 
-Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. For example, a resolution of 800x1200 has a 2:3 ratio. Some images may need to be cropped with a user's choice of image editing software to achieve this ratio. There is no hard requirement for enforcing this ratio at this time.
+The image editor in the performer edit form has crop templates for each crop label, from `Face` to `Full body`, with guide lines showing where the performer should sit in the frame. Every vertical template is 2:3, like 800x1200, and the `Wide` template is 16:9. Cropping with a template gives images that line up with the rest of the profile.
+
+This ratio is not strictly enforced, but images in other ratios may be cropped or replaced.
 
 ## Performer Image Size
 
@@ -33,13 +105,33 @@ Our preferred aspect ratio for vertical images (portrait orientation) is 2:3. Fo
 
 {==
 
-**Images greater than 1280px will be automatically downscaled, "low quality" images may be rejected or removed.**
+**Low quality images may be rejected or removed when better images are available.**
 
 ==}
 
 #### Explanation
 
-The maximum size for images in the Stash-Box software is 1280 pixels. Anything larger than that in either dimension will be downscaled automatically to that size. Images may be removed as "low quality" if they are considered too small or blurry if better alternative images are available for the performer. However, no specific minimum resolution has been agreed upon at this time.
+StashDB keeps images at the size they were uploaded, so always use the largest version available. Images that are too small or blurry may be removed as "low quality" if better images of the performer are available, but no minimum resolution has been agreed on.
+
+## Edited Performer Images
+
+#### Guideline
+
+{==
+
+**Images must not be edited with generative AI tools, such as for upscaling or background removal.**
+
+==}
+
+#### Explanation
+
+Generative AI tools don't just change an image, they invent detail that was never in it: an upscaled face, a smoothed-out tattoo or a filled-in background shows something the camera didn't capture. Performer images exist to show what the performer actually looks like, so an image altered this way no longer does its job, however good it looks.
+
+Simple edits that don't add anything to the image, like cropping and rotating, are fine.
+
+!!! warning "Exceptions"
+
+    - [Unsuitable Performer Images](#unsuitable-performer-images): other people in the frame can be blurred out when no good images of the performer on their own can be found, please see the linked guideline for more details
 
 ## Performer Placeholder Images
 
@@ -53,7 +145,7 @@ The maximum size for images in the Stash-Box software is 1280 pixels. Anything l
 
 #### Explanation
 
-Studios will often use anonymous placeholder images when they don't have anything else for a performer. These placeholder images should not be added to StashDB and any existing placeholders should be removed, even if they are the only images available for a performer. When imported into Stash, they can trick filters into thinking a performer has an image attached even though that image is functionally useless.
+Studios often use an anonymous placeholder image when they have nothing else for a performer. These should not be added to StashDB, and existing ones should be removed, even if they are the only image of the performer. When imported into Stash, they trick filters into treating the performer as having an image, even though the image is useless.
 
 ## Performer Watermarks / Logos
 
@@ -61,55 +153,33 @@ Studios will often use anonymous placeholder images when they don't have anythin
 
 {==
 
-**It is recommended to edit watermarks or logos out of performer images if possible, but not required.**
+**Editing watermarks or logos out of performer images is recommended, but not required.**
 
 ==}
 
 #### Explanation
 
-There is no hard rule regarding watermarks and logos in performer images, but it is still recommended to avoid them if possible. Sometimes, these images can be cropped to remove unwanted watermarks or logos with your choice of image editing software. Some programs will allow you to "heal" the logo to remove it without cropping. If the logo is unobtrusive, "healing" it would create an odd smear, or removing it entirely would result in an awkward crop, then it may be better to leave it as-is.
+Watermarks and logos can often be cropped out, or removed by "healing" them in an image editor. If the logo is unobtrusive, or removing it would leave an odd smear or an awkward crop, it may be better to leave it as it is.
 
-## Multiple Performer Images
+## Unsuitable Performer Images
 
 #### Guideline
 
 {==
 
-**Images with multiple performers should be cropped if possible, rejected or removed if better images are available.**
+**Images showing other people, sex acts or extreme BDSM should be cropped if possible, and removed if better images are available.**
 
 ==}
 
 #### Explanation
 
-Images that contain multiple people should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove unwanted subjects with your choice of image editing software.
+These images make a performer harder to identify, or show far more than a profile needs:
 
-## Hardcore Performer Images
+- other people in the frame, who may be mistaken for the performer
+- explicit sex acts
+- extreme BDSM, such as severe contortions or possible injury to the body
 
-#### Guideline
-
-{==
-
-**Images with explicit sex acts should be cropped if possible, rejected or removed if better images are available.**
-
-==}
-
-#### Explanation
-
-Images that contain explicit sex acts should be removed as "low quality" if better alternative images are available for the performer. Sometimes, these images can be cropped to remove hardcore content with your choice of image editing software.
-
-## BDSM Performer Images
-
-#### Guideline
-
-{==
-
-**Images showing extreme BDSM practices should be cropped if possible, rejected or removed if better images are available.**
-
-==}
-
-#### Explanation
-
-Images that contain explicit or extreme BDSM practices should be removed as "low quality" if better alternative images are available for the performer. Images could qualify for removal if they show severe contortions or possible injury to the body. Sometimes, these images can be cropped to remove explicit content with your choice of image editing software.
+Crop them in an image editor if the performer can be shown on their own. If other people can't be cropped out, and no good images of the performer on their own can be found, they may be blurred instead. Otherwise, remove these images as "low quality" once better images are available. Nude images, including those labelled `Explicit`, are fine on their own.
 
 ## Animated Performer Images
 
@@ -117,26 +187,10 @@ Images that contain explicit or extreme BDSM practices should be removed as "low
 
 {==
 
-**Performer images must be static, animated images are not allowed at this time.**
+**Performer images must be static: animated images are not allowed anywhere on StashDB.**
 
 ==}
 
 #### Explanation
 
-Animated GIFs or WEBPs are not allowed as performer images at this time. These animated images are likely a niche preference and these files often take up a lot of space. For these reasons and for the sake of consistency on StashDB, we ask that you hold off on adding them for now.
-
-There is a strong desire to add some form of [performer image categorization](https://github.com/stashapp/stash-box/issues/237){:target="_blank"} to Stash-Box in the future. The ability to properly flag and filter animated images would likely allow us to remove this restriction, but unfortunately we cannot say how long it will take to add this feature to StashDB.
-
-## Performer Image Selection
-
-#### Guideline
-
-{==
-
-**Variety is encouraged, allowing for different user preferences and easier identification from throughout a performer's career.**
-
-==}
-
-#### Explanation
-
-A variety of performer images is welcomed and encouraged. This includes different "looks" from throughout a performer's career as well as various crops and poses. Different hair styles and colors, different body types or ages, with clothes or without clothes, close-up headshots or full body portraits, facing towards the camera or facing away, etc. Images that include distinctive features like tattoos may help with easier identification as well. More options on StashDB means a greater likelihood that users can find an appropriate image for importing into Stash or for identifying performers. Just be sure that any images you add don't violate any of the [separate requirements listed above](#performer-images).
+Animated GIFs and WebPs are not allowed as performer images, or as any other image on StashDB. They take up a lot of space, and are a niche preference.

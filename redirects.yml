@@ -183,19 +183,19 @@ docs/performers/edit/performer-images:
         image-size: performers/images.md#performer-image-size
         placeholders: performers/images.md#performer-placeholder-images
         watermarks--logos: performers/images.md#performer-watermarks-logos
-        multiple-performers: performers/images.md#multiple-performer-images
-        hardcore-images: performers/images.md#hardcore-performer-images
-        bdsm-images: performers/images.md#bdsm-performer-images
+        multiple-performers: performers/images.md#unsuitable-performer-images
+        hardcore-images: performers/images.md#unsuitable-performer-images
+        bdsm-images: performers/images.md#unsuitable-performer-images
         animated-images: performers/images.md#animated-performer-images
         image-selection: performers/images.md#performer-image-selection
 docs/performers/edit/performer-images/animated-performer-images:
     to: performers/images.md#animated-performer-images
 docs/performers/edit/performer-images/bdsm-performer-images:
-    to: performers/images.md#bdsm-performer-images
+    to: performers/images.md#unsuitable-performer-images
 docs/performers/edit/performer-images/hardcore-performer-images:
-    to: performers/images.md#hardcore-performer-images
+    to: performers/images.md#unsuitable-performer-images
 docs/performers/edit/performer-images/multi-performer-images:
-    to: performers/images.md#multiple-performer-images
+    to: performers/images.md#unsuitable-performer-images
 docs/performers/edit/performer-images/performer-aspect-ratio:
     to: performers/images.md#performer-aspect-ratio
 docs/performers/edit/performer-images/performer-image-selection:
