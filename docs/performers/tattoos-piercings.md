@@ -13,6 +13,24 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Visual Evidence
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Tattoos and piercings are recorded from how the performer looks in their scenes and galleries.**
+
+==}
+
+#### Explanation
+
+Studio and database profiles are often incomplete or out of date, as performers get new tattoos and piercings, or have them removed, during their career. What can be seen in their scenes and galleries takes precedence over any written source.
+
+Accurate tattoos and piercings are among the best ways to identify a performer, for example when they start performing under a new alias.
+
+#### Guidance
+
+Describe each tattoo and piercing in the text fields, with its location and a short description of what it looks like.
+
+Close-up images can be added to the performer's profile as well, labelled with the `Identifying detail` style. They show what a text description can't, and make it much easier to recognise the performer under a new alias. Add the date the image is from, if it's known, so that tattoos that were added or removed later can be told apart.

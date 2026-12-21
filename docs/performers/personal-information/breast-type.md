@@ -13,6 +13,18 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Visual Evidence
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Breast type is confirmed from how the performer looks in their scenes.**
+
+==}
+
+#### Explanation
+
+Performers in adult content are generally nude, and scars from breast surgery are hard to hide in most of the situations it depicts. What can be seen in their scenes and galleries takes precedence over any written source.
+
+Breast type is set to `N/A` automatically for male and transgender male performers.
