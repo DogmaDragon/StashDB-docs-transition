@@ -25,9 +25,9 @@ Guidelines follow a particular format, separating information into a few differe
 
 #### Explanation
 
-Sometimes there is a divide between how a performer presents their gender identity in public compared to how their gender is presented professionally. This is most often seen with performers who publicly identify as non-binary in interviews and on social media but often present themselves as female within adult content. In these situations, their personal identity as non-binary takes precedence over their professional presentation as female.
+How performers describe their gender in public sometimes differs from how they are presented in adult content. This is most often seen with performers who identify as non-binary in interviews and on social media, but are presented as female by the studios they work with. Their personal identity as non-binary takes precedence over their professional presentation as female.
 
-This policy is meant to both respect a performer's personal gender identity while also avoiding difficult and unproductive efforts to analyze what are often inconsistent professional presentations of gender.
+This respects the performer's own identity, and avoids difficult and unproductive arguments over what are often inconsistent professional presentations.
 
 
 ## Mid-Career Transitions
@@ -36,14 +36,20 @@ This policy is meant to both respect a performer's personal gender identity whil
 
 {==
 
-**Two separate profiles should be created to represent a performer's gender presentation from before and after their transition.**
+**A performer who fully transitions during their career gets two profiles: one from before the transition, and one from after.**
 
 ==}
 
 #### Explanation
 
-In a few rare but notable cases, a performer's career has continued after a complete transition in their gender identity and presentation. In this situation, their scenes should be divided into two separate profiles reflecting their gender both before and after this transition.
+In a few rare but notable cases, a performer's career has continued after a complete transition in their gender identity and presentation, like [Lance Hart](https://stashdb.org/performers/dced84c8-4728-46f5-be3d-88ecd4b62da0){:target="_blank"} who later performed as [Lucy Hart](https://stashdb.org/performers/5e2b0539-e43a-472d-a7ff-f5fd298ed7b4){:target="_blank"}. Their scenes are divided between the two profiles, so that each profile reflects the content of the scenes it is credited on.
 
-This allows the performer profiles to better reflect the content of the scenes made pre- and post-transition. While the older profile is no longer an accurate representation of their gender identity, it is the best compromise we've found with the tools currently available within the Stash-Box software.
+The older profile no longer represents the performer's gender identity, but it is the best compromise we've found with the tools available in Stash-Box.
 
-Typically the performer changes their name at the same time, which should help differentiate the two profiles and periods of their career. Otherwise, they may need a [disambiguation](disambiguation.md).
+What matters is a change in how the performer is presented in their scenes, not a change in identity alone. A performer who comes out as non-binary but keeps performing as before still has a single profile, with their gender updated as described in [Personal Gender Identity](#personal-gender-identity).
+
+These profiles are deliberately separate, and should never be [merged](/performers/generic-actions/merge.md#merge-candidates). The performer usually changes their name at the same time, which tells the two profiles apart. Otherwise, they need a [disambiguation](disambiguation.md#disambiguating-shared-names).
+
+#### Guidance
+
+The [edit comment](/edits/index.md#edit-comments) that creates the second profile should link to the first, so that voters and later editors can see the two profiles belong to the same performer.
