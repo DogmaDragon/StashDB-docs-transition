@@ -168,6 +168,14 @@ Secondary and tertiary sources, such as databases and other sites that collect t
 
 This is the reason StashDB works the way it does: every submission is reviewed and voted on by other editors before it is added to the database. Whatever your source, say where your information came from in the [edit comment](/edits/index.md#edit-comments), so that voters can check it.
 
+### Can I link to piracy sites?
+
+No. StashDB catalogues content that was published by its rightful owners, and does not point anyone towards pirated copies: links to piracy sites are not allowed anywhere on StashDB, including performer and studio profiles, scenes and edit comments.
+
+This covers sites that host or link to pirated videos, such as tube sites with stolen uploads, file hosts, torrent trackers and sites offering magnet links. It also covers databases that offer downloads alongside their metadata, such as JAV Library and JAV Guru.
+
+Piracy sites are not acceptable as a source either. If a piracy site is the only place you can find some metadata, find an official source before submitting it. Edits that link to piracy sites will be rejected, and repeat offenders will face [moderation action](/moderation/enforcement.md).
+
 ### Where can I find out how to handle a specific studio?
 
 Some studios structure their metadata in ways that need extra explanation, such as where to find their studio codes or which of their sites to use. Contributors often write these up on our Discourse forum under the [#metadata-structure](https://discourse.stashapp.cc/tag/metadata-structure){:target="_blank"} tag. Check there before adding scenes from an unfamiliar studio, and consider writing one up yourself once you have worked out a tricky studio.

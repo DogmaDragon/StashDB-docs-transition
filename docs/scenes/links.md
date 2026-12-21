@@ -50,10 +50,6 @@ If some of the metadata came from somewhere other than the source link, such as 
 
 #### Explanation
 
-StashDB catalogues content that was published by its rightful owners, and does not point anyone towards pirated copies. This covers sites that host or link to pirated videos, such as tube sites with stolen uploads, file hosts, torrent trackers and sites offering magnet links. It also covers databases that offer downloads alongside their metadata, such as JAV Library and JAV Guru, see [JAV Scenes](/scenes/generic-actions/create.md#jav-scenes).
+StashDB catalogues content that was published by its rightful owners, and does not point anyone towards pirated copies. For what counts as a piracy site, and why they can't be used as a source either, please see [Can I link to piracy sites?](/faq/index.md#can-i-link-to-piracy-sites)
 
-#### Guidance
-
-Piracy sites are not acceptable as a source either, see [Which sources can I trust?](/faq/index.md#which-sources-can-i-trust). If a piracy site is the only place you can find a scene's metadata, find an official source before submitting it.
-
-Edits that link to piracy sites will be rejected, and repeat offenders will face [moderation action](/moderation/enforcement.md).
+Many JAV databases fall into this category because they offer downloads alongside their metadata, such as JAV Library and JAV Guru, see [JAV Scenes](/scenes/generic-actions/create.md#jav-scenes).
