@@ -13,6 +13,16 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Presented Ethnicity
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**When a performer's ethnicity is in doubt, use the one they most often present as.**
+
+==}
+
+#### Explanation
+
+Ethnicity is as fluid in the adult industry as it is anywhere else: a light-skinned Black performer may be credited as Latin by one studio, and a Latin performer as Black by another. Rather than trying to settle the question, use the ethnicity the performer is most often presented as.

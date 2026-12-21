@@ -13,6 +13,18 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Verifying Heights
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Check a listed height against how the performer looks in their scenes.**
+
+==}
+
+#### Explanation
+
+Studios sometimes exaggerate or invent a performer's height. Unlike a birthdate, a height can be checked by eye: a performer listed at 170 cm who looks about right next to a co-star listed at 180 cm is good enough.
+
+Heights are entered in whole centimeters.

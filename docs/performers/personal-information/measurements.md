@@ -13,6 +13,18 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Verifying Measurements
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Check listed measurements against how the performer looks in their scenes.**
+
+==}
+
+#### Explanation
+
+Studios sometimes exaggerate or invent a performer's measurements. Unlike a birthdate, measurements can be checked by eye, so be wary of listed measurements that clearly don't match the performer's scenes and galleries.
+
+Measurements are entered in inches, with US cup sizes. Convert metric measurements and other cup sizing systems before entering them.

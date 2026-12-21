@@ -13,6 +13,16 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Country of Residence
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Nationality is the country a performer currently lives and works in, not their ethnicity or birthplace.**
+
+==}
+
+#### Explanation
+
+The field is easily mistaken for a performer's ethnicity or the country they were born in. Ethnicity has [its own field](ethnicity.md), and a birthplace isn't recorded at all: a performer born in Brazil who lives and works in the United States has the United States as their nationality.
