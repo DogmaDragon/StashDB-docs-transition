@@ -13,6 +13,20 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
-!!! info
+## Confirmed Deaths
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+#### Guideline
+
+{==
+
+**Only add a deathdate confirmed by a reputable news source or the performer's own social media.**
+
+==}
+
+#### Explanation
+
+A deathdate is only added once it has been reported by a reputable industry news source, like [XBIZ](https://www.xbiz.com/){:target="_blank"}, or announced on the performer's own social media accounts.
+
+#### Guidance
+
+Link the article or post confirming the death in the [edit comment](/edits/index.md#edit-comments).
