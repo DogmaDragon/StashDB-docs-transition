@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting...</title>
+<link rel="canonical" href="../../../faq/#scenes">
+<script>
+var anchors = {
+ "duplicate-scenes": "../../../scenes/generic-actions/create/#duplicate-scenes",
+ "check-performers": "../../../faq/#check-performers",
+ "scene-edit-comments": "../../../edits/#edit-comments"
+};
+var fallback = "../../../faq/#scenes";
+var hash = location.hash.slice(1);
+location.replace(anchors[hash] || (hash && fallback.indexOf("#") < 0 ? fallback + "#" + hash : fallback));
+</script>
+<meta http-equiv="refresh" content="0; url=../../../faq/#scenes">
+</head>
+<body><a href="../../../faq/#scenes">This page has moved.</a></body>
+</html>
