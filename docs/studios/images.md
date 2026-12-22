@@ -13,6 +13,28 @@ Guidelines follow a particular format, separating information into a few differe
 
 ---
 
+## Logo Formats
+
+#### Guideline
+
+{==
+
+**Studio images should be the studio's logo with a transparent background, preferably as an SVG.**
+
+==}
+
+#### Explanation
+
+Stash shows studio logos on top of scene cover images, so a transparent background lets the logo sit cleanly over the cover instead of covering it with a box. Studio images are the only images on StashDB that can be uploaded as SVG or PNG, which both keep transparency. SVG is preferred, since it stays sharp at any size; otherwise, use the largest PNG available.
+
+StashDB keeps images at the size they were uploaded, so there is no need to shrink a logo before uploading it.
+
+#### Guidance
+
+If the studio doesn't offer its logo as an SVG, you may create an SVG version yourself, within reason: it must faithfully recreate the logo the studio uses, not a redesign or an approximation.
+
+Some studios only have a banner or another image instead of a logo, because nothing better has been found yet. Replacing it with a proper logo is always welcome.
+
 ## Seasonal Logos
 
 #### Guideline

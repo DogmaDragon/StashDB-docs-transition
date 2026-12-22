@@ -225,13 +225,6 @@ When submitting a new scene, make sure that you are not [missing any performers]
 
 Before adding a new studio, make sure it doesn't already exist by searching [StashDB's list of studios](https://stashdb.org/studios){:target="_blank"}. Additional search terms will expand the list of results on that page right now, so try to limit yourself to the most unique search term in your studio's name. Also, be aware of our other policies for [creating studios]({{ site.baseurl }}/docs/studios/create/) that may be relevant.
 
-### Check Image Size
-
-{: .important }
-**Large images (greater than 1280px in either dimension) are automatically downscaled, which may remove transparency from PNGs.**
-
-Images uploaded to StashDB will be downscaled to no greater than 1280 pixels in either dimension. Due to an old bug, PNGs may be converted to JPGs when downscaling. This means that studio images might lose any transparency they may have if it's over 1280 pixels tall or wide. While this bug has been fixed for most users, it may still affect the occasional file. You may need to manually downscale transparent images to fit these size requirements before uploading them to StashDB if it becomes a problem.
-
 ---
 
 ## Tags

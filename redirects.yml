@@ -113,10 +113,10 @@ docs/faq_getting-started/studios:
     to: faq/index.md#studios
     anchors:
         duplicate-studios: faq/index.md#duplicate-studios
-        check-image-size: faq/index.md#check-image-size
+        check-image-size: studios/images.md#logo-formats
         studio-edit-comments: edits/index.md#edit-comments
 docs/faq_getting-started/studios/check-image-size:
-    to: faq/index.md#check-image-size
+    to: studios/images.md#logo-formats
 docs/faq_getting-started/studios/duplicate-studios:
     to: faq/index.md#duplicate-studios
 docs/faq_getting-started/studios/studio-edit-comments:
