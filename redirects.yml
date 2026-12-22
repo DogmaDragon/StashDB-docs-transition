@@ -110,15 +110,15 @@ docs/faq_getting-started/stashdb/whats-a-phash:
 docs/faq_getting-started/stashdb/whats-a-stashid:
     to: faq/index.md#whats-a-stashid
 docs/faq_getting-started/studios:
-    to: faq/index.md#studios
+    to: studios/index.md
     anchors:
-        duplicate-studios: faq/index.md#duplicate-studios
+        duplicate-studios: studios/generic-actions/create.md#duplicate-studios
         check-image-size: studios/images.md#logo-formats
         studio-edit-comments: edits/index.md#edit-comments
 docs/faq_getting-started/studios/check-image-size:
     to: studios/images.md#logo-formats
 docs/faq_getting-started/studios/duplicate-studios:
-    to: faq/index.md#duplicate-studios
+    to: studios/generic-actions/create.md#duplicate-studios
 docs/faq_getting-started/studios/studio-edit-comments:
     to: edits/index.md#edit-comments
 docs/faq_getting-started/tags:

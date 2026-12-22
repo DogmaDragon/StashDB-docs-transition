@@ -33,6 +33,24 @@ Any other studio or scene known to violate the consent of its performers will be
 
     **Scenes and images known to include underage performers are never allowed. [Report them to StashDB's admins](https://discourse.stashapp.cc/g/stashdb_admins){:target="_blank"}, who can also remove them from the edit history.**
 
+## Duplicate Studios
+
+#### Guideline
+
+{==
+
+**Search for an existing entry before creating a studio, but studios with the same name in different networks are not duplicates.**
+
+==}
+
+#### Explanation
+
+Search [StashDB's list of studios](https://stashdb.org/studios){:target="_blank"} before creating a new one. That search looks for your exact text anywhere in a studio's name, its aliases or its network's name, so a longer search finds fewer results: `Cum Louder` won't find a studio named `CumLouder`. Search for the most distinctive word in the studio's name instead.
+
+The same name can belong to more than one studio when they are in different networks. Rocco Siffredi's studio exists under both Evil Angel and Adult Time, because he produced scenes for both networks: each studio holds the scenes released by its own network, and they should not be combined.
+
+If you do find a true duplicate, please see [Valid Reasons for Deletion](destroy.md#valid-reasons-for-deletion) for how to move its scenes and delete it.
+
 ## Amateur Studios
 
 #### Guideline
