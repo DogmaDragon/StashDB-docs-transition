@@ -19,14 +19,16 @@ Guidelines follow a particular format, separating information into a few differe
 
 {==
 
-**If the tag you're editing doesn't have a category yet, add one yourself even if you have to guess to mark it as "sorted".**
+**Every tag should have a category: if you're not sure which one fits, use your best judgement.**
 
 ==}
 
 #### Explanation
 
-If the tag you're editing doesn't have a category yet, try to assign one in the same edit. This shows that somebody has handled a tag, [marking it as "sorted"](/faq/index.md#sorted-vs-unsorted-tags) to some extent.
+StashDB organizes tags in two levels: [categories](https://stashdb.org/categories){:target="_blank"}, and the tags within them. Unlike in Stash, tags can't be nested any further.
+
+Moving a tag to another category is not a destructive edit, since it doesn't change any scenes, so a category that later turns out to be wrong is easily corrected. If a tag you're creating or editing has no category, add one in the same edit.
 
 #### Guidance
 
-Categories are easy to correct afterwards, so don't worry about guessing. Also feel free to ask in the **#ministry-of-truth** channel on [Discord](/guides/joining-discourse-and-discord.md) for clarification.
+If you're unsure, ask in the **Ministry of Truth**, either the **#ministry-of-truth** channel on [Discord](/guides/joining-discourse-and-discord.md) or the [category on Discourse](https://discourse.stashapp.cc/c/stashdb/ministry-of-truth/){:target="_blank"}.

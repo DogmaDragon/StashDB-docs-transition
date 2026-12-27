@@ -31,6 +31,14 @@ Since users can rename a tag to anything they'd like from within Stash, a tag's 
 
 If you feel like a different name would be preferable for a particular tag, be sure to [check its edit history](/faq/index.md#read-tag-edit-histories) first to see if it's been considered before or why it's using the current primary name.
 
+!!! note "Needs review"
+
+    This guideline is waiting on a possible rewrite. Open points:
+
+    - Since Stash v0.30.0, each local tag is linked to its StashDB tag by ID, and v0.31.0 added a tagger for tags. Users can keep any local name, so there is rarely a good reason to rename a StashDB tag
+    - A suggested rule: only rename a tag when its current name is wrong, misleading or inconsistent with similar tags, not to suit a personal preference
+    - Renaming isn't a destructive edit in stash-box, so it passes with an ordinary vote
+    - Renaming a merge target to the name of a tag being merged into it makes the merge fail: see [Tag Merge Targets](/tags/generic-actions/merge.md#tag-merge-targets)
 
 ## Capitalizing Names
 
@@ -38,12 +46,12 @@ If you feel like a different name would be preferable for a particular tag, be s
 
 {==
 
-**Title casing for words and phrases, all-caps with no punctuation for acronyms.**
+**Use title case for words and phrases, and capitals with no punctuation for acronyms.**
 
 ==}
 
 #### Explanation
 
-Tag names and aliases should follow [proper title-casing](https://capitalizemytitle.com/style/AP/){:target="_blank"} for individual words and phrases. This means most words will only have the first letter capitalized but small words in the middle of a phrase (prepositions, conjunctions, articles, etc.) should be left completely lower case. For example, `Missing or Removed` would be correct. `Missing Or Removed`, `missing or removed`, and `MISSING OR REMOVED` would be incorrect.
+Tag names and [aliases](aliases.md#capitalizing-aliases) follow [proper title-casing](https://capitalizemytitle.com/style/AP/){:target="_blank"} for individual words and phrases. This means most words will only have the first letter capitalized but small words in the middle of a phrase (prepositions, conjunctions, articles, etc.) should be left completely lower case. For example, `Missing or Removed` would be correct. `Missing Or Removed`, `missing or removed`, and `MISSING OR REMOVED` would be incorrect.
 
 However, every letter should be capitalized for acronyms. There should also be no punctuation between each letter. For example, `BDSM` would be correct. `Bdsm`, `bdsm`, and `B.D.S.M.` would be incorrect.

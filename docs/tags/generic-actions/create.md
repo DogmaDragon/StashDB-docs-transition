@@ -19,18 +19,17 @@ Guidelines follow a particular format, separating information into a few differe
 
 {==
 
-**Search StashDB for similar terms, check tag descriptions and aliases to avoid overlap.**
+**Search for similar tags, and check their descriptions and aliases, before creating a new one.**
 
 ==}
 
 #### Explanation
 
-Tags that are considered too similar to existing tags on StashDB will be rejected.
+Tags that are too similar to existing tags will be rejected. Search [StashDB's tag list](https://stashdb.org/tags){:target="_blank"}, which also searches aliases, for every term your tag could go by, and read the descriptions of similar tags to see how they are used. Some overlap between tags is allowed, but each one needs a helpful distinction from the others.
 
 #### Guidance
 
-Be sure to search [StashDB's tag list](https://stashdb.org/tags){:target="_blank"} for similar terms and check tag descriptions to see how they compare to the intended usage of your new tag. Some crossover between tags is allowed, but tags require helpful distinctions between them. Also make sure your new tag's primary name and any aliases you've attached to it are not already used by another tag as an alias. Conflicting aliases will cause your submission to fail, even if it is approved by the voters. StashDB's [tag search](https://stashdb.org/tags){:target="_blank"} considers aliases, so they shouldn't be too hard to spot.
-
+Make sure your new tag's name and aliases aren't already used by another tag, as a name or as an alias. A conflicting alias makes the edit fail when it is applied, even after the voters have approved it.
 
 ## New Tag Requirements
 
@@ -38,14 +37,16 @@ Be sure to search [StashDB's tag list](https://stashdb.org/tags){:target="_blank
 
 {==
 
-**Must have a clear, helpful, and distinctive usage. Tags that can be scraped from somewhere are considered more helpful.**
+**A new tag must have a clear, helpful and distinctive meaning that existing tags don't already cover.**
 
 ==}
 
 #### Explanation
 
-New tags must have a clear, helpful, and distinctive usage for them to be eligible for creation. In other words, if your proposed tag is considered too vague, too niche, or too similar to other tags, it will be rejected by the voters. This of course is very subjective, but nearly everything involving tags will be subjective. New tags will also be considered more helpful if they can be [scraped from a studio source](/faq/index.md#scraped-vs-manual-tags) already covered on StashDB.
+A tag that is too vague, too niche or too close to an existing tag will be rejected. These are subjective calls, and the bar is deliberately high: every collector has tags they would like to see, but each new tag has to be useful across the whole database. **Big Naturals** was only added after three years of discussion, because **Big Tits** and **Natural Tits** already exist, and together they describe most of the same scenes.
+
+A tag that studios already use can be scraped onto scenes, but that only helps if the studio's tag means the same thing on StashDB. Often it doesn't: studios use "spanking" for any smack on the butt, while on StashDB [Spanking](https://stashdb.org/tags/bfef1317-bd95-4f30-b674-5f17390354d7){:target="_blank"} means slapping a performer's backside for a time while doing nothing else of significance. The casual smacking seen during many sex scenes is [Ass Smacking](https://stashdb.org/tags/5aaafb6e-120f-428f-930b-fa5128074f20){:target="_blank"} instead, so scraping a studio's "spanking" tag verbatim mistags the scene. See [Studio Tags](/scenes/details/tags.md#studio-tags) for another example. A new tag is most helpful when it's clear how studios' tags map onto it.
 
 #### Guidance
 
-So be sure to [check for duplicate tags first](#duplicate-tags) and make your case to the voters in your [edit comment](/edits/index.md#edit-comments). [Adding a category](/tags/details/category.md#assigning-tag-categories) wouldn't hurt either.
+Make your case to the voters in your [edit comment](/edits/index.md#edit-comments). It helps to give the new tag a [category](/tags/details/category.md#assigning-tag-categories) and a description in the same edit.

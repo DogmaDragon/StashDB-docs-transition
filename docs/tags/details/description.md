@@ -15,4 +15,4 @@ Guidelines follow a particular format, separating information into a few differe
 
 !!! info
 
-    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](LINKZ) for more information.
+    There are currently no written guidelines relating to this subject. If you would like to suggest one, please see [this page](/guides/guideline-proposals.md) for more information.

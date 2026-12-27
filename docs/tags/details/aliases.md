@@ -19,17 +19,21 @@ Guidelines follow a particular format, separating information into a few differe
 
 {==
 
-**Make sure there aren't any other tags that would be a better fit for an alias, or that another tag isn't using it already.**
+**An alias must not be used by another tag, and must fit this tag better than any other.**
 
 ==}
 
 #### Explanation
 
-Tag aliases on StashDB have limited usefulness at the moment. They do not have the same functionality as Stash's tag aliases. However, we are still trying to use them in anticipation of future updates to both Stash and Stash-Box. Aliases can be used as alternative primary names, reflections of previously merged tags, terms used by a studio not covered by current aliases, alternate spellings, common misspellings, etc.
+Aliases help editors find a tag under the other names it goes by: alternative names, the names of tags merged into it, terms studios use for it, other spellings and common misspellings.
 
 #### Guidance
 
-The only limit for tag aliases other than basic relevancy is the following: Are there other tags using this term as its primary name? Are there other tags using this term as an alias? Are there any tags where this term would better fit as an alias? Would this alias be better suited as its own tag?
+Before adding an alias, check that:
+
+- no other tag uses the term as its name or as an alias: an alias another tag already has makes the edit fail when it is applied
+- no other tag would be a better fit for it
+- the term doesn't deserve to be [its own tag](/tags/generic-actions/create.md#new-tag-requirements)
 
 
 ## Capitalizing Aliases
@@ -38,12 +42,10 @@ The only limit for tag aliases other than basic relevancy is the following: Are 
 
 {==
 
-**Title casing for words and phrases, all-caps with no punctuation for acronyms.**
+**Use title case for words and phrases, and capitals with no punctuation for acronyms.**
 
 ==}
 
 #### Explanation
 
-Tag names and aliases should follow [proper title-casing](https://capitalizemytitle.com/style/AP/){:target="_blank"} for individual words and phrases. This means most words will only have the first letter capitalized but small words in the middle of a phrase (prepositions, conjunctions, articles, etc.) should be left completely lower case. For example, `Missing or Removed` would be correct. `Missing Or Removed`, `missing or removed`, and `MISSING OR REMOVED` would be incorrect.
-
-However, every letter should be capitalized for acronyms. There should also be no punctuation between each letter. For example, `BDSM` would be correct. `Bdsm`, `bdsm`, and `B.D.S.M.` would be incorrect.
+Aliases follow the same capitalization as tag names, please see [Capitalizing Names](name.md#capitalizing-names) for the full rules and examples.

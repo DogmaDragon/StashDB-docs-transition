@@ -220,35 +220,31 @@ When submitting a new scene, make sure that you are not [missing any performers]
 
 ### Read Tag Edit Histories
 
-{: .important }
-**Comments in the "Edits" tab will often explain why a tag is organized a certain way, so check it first before making an edit.**
+**The comments in a tag's edit history often explain why it is organized the way it is: read them before editing the tag.**
 
-If you're wondering why a tag is named/defined/organized a certain way, often the answer is in its edit history. In a tag's detail page, click on the "Edits" tab underneath its list of aliases. The comments on these edit submissions often explain the reasoning behind them, sometimes at great length. If you feel like a tag needs to be changed or merged in some way, please look through these edit comments first. They may show you that an idea has already been considered and explain why it hasn't been implemented.
+Open the "Edits" tab on a tag's page, under its list of aliases. The comments on past edits often explain, sometimes at great length, why a tag is named, described or organized the way it is. An idea you have for a tag may already have been considered there, along with the reasons it wasn't adopted.
 
 ### Check Tag Usage
 
-{: .important }
-**Look at the scenes underneath a tag to get an idea of its current usage before submitting a destructive edit or description change.**
+**Look through a tag's scenes to see how it is actually used before changing its description or merging or deleting it.**
 
-Before submitting an edit to a tag, always look through the scenes underneath it first. Most tags are defined to [match their current usage]({{ site.baseurl }}/docs/faq_getting-started/tags/scraped-vs-manual-tags/), so you will need to have a good idea of how it's currently used before you can make an informed decision about how it should be handled. If you're trying to write a new definition for a tag that's missing one, you may find that its scenes are using that tag differently than what you assumed. A tag's current usage, the consistency of its usage, the source of its scenes, and its total number of scene entries will all factor into decisions regarding possible edits.
+A tag's description should [match how it is used](#scraped-vs-manual-tags), and that can be different from what its name suggests. How consistently a tag is used, which studios its scenes come from and how many scenes it is on all affect what can be done with it.
 
 ### Scraped vs. Manual Tags
 
-{: .important }
-**Most tags attached to scenes were scraped from studio sources, not manually added by editors.**
+**Most tags on scenes were scraped from studios, so a tag's usage often follows the studios rather than its description.**
 
-Currently, most tags attached to scenes are scraped from the original studio or some other official source, not manually added from the editors of StashDB. Our current methods of manually adding/removing a scene's tags individually isn't too bad on a small scale, but they are far too tedious and time-consuming to be worth using for large shifts in our tag organization in most cases. This means that most of StashDB's tag list leans on scraped tags in their organization and usage, rather than attempting to enforce major deviations from those sources. This may explain inaccuracies, inconsistencies, or other peculiarities of a particular tag. [Reading through the edit comments]({{ site.baseurl }}/docs/faq_getting-started/tags/read-tag-edit-histories/) may explain in further detail.
+Most scenes are tagged by scraping the studio, and fixing tags by hand one scene at a time is far too slow to change how a tag is used across thousands of scenes. Studio tags are often inaccurate, as described in [Studio Tags](/scenes/details/tags.md#studio-tags), so a tag can be on scenes that don't match its description on StashDB. Curated tags rank above scraped ones, and editors are welcome to correct a scene's tags by hand, but a tag's overall usage changes slowly. Its [edit history](#read-tag-edit-histories) often explains any peculiarities.
 
 ### Sorted vs. Unsorted Tags
 
-{: .important }
-**Tags without categories and/or descriptions are considered "unsorted" and should generally be avoided when manually adding tags to scenes.**
+**Almost every tag on StashDB has a category and description: the few that don't are left over from the seed data and should be avoided.**
 
-If a tag doesn't have a category or description, then it is likely still unsorted. It will usually have a sparse or non-existent edit history as well. This means it's exact usage hasn't been determined yet, no potential merge targets have been found, and no decision has been made on if it's even worth keeping. It's usually preferable to avoid unsorted tags when manually adding them to a scene yourself. If you're just adding scraped tags though, don't worry if they're currently sorted or unsorted. More scraped sources for an unsorted tag could help us decide what to do with it in the future. Finally, if you want to find a quick list of sorted tags, lean on the [Tag Categories page of StashDB](https://stashdb.org/categories){:target="_blank"}. Every tag with a category assigned will be organized to some extent already.
+A tag with a [category](/tags/details/category.md#assigning-tag-categories) and description has been organized by other editors. A handful of tags from StashDB's original seed data still have neither: their meaning hasn't been settled, and they may still be merged or deleted. Avoid adding them to scenes by hand, but don't worry if they come in with scraped tags. The [Tag Categories page](https://stashdb.org/categories){:target="_blank"} lists every tag that has a category.
 
 ### Merging and Destroying Tags
 
-{: .important }
-**Unsorted tags that do not have a unique and helpful meaning are candidates for merging/deleting.**
+**Merging or deleting a tag changes every scene it's on, so keep a tag whenever there's doubt.**
 
-Great care must be taken when merging or deleting tags. When tags are merged or destroyed, it is not easily reversed. Currently, the goal when handling unsorted tags is consolidation. We are aiming to merge all closely related tags together while deleting any that are considered extraneous. The purpose is to create a curated set of tags that are as helpful and as consistent as possible, spanning every studio on StashDB. Just like with other parts of the database, merging is always preferred over deleting. Candidates for a merge/deletion could be tags that seem too vague, too specific, or otherwise irrelevant. These are of course subjective calls, but the rule of thumb should be, "Does this tag have a unique and helpful meaning?" If the answer is "yes", then keep it. If it's "no", then merging/deleting may be the best option. However, we are still trying to be conservative in our approach. Reverting changes can be tricky, so it's better to err on the side of keeping a tag if there's any doubt. Merges should also aim for a resulting tag that is consistent in its meaning. If the inclusion of a tag would result in less consistency of meaning, then it may be best to leave it separate for now. Finally, please remember to include any merged tag names [as aliases]({{ site.baseurl }}/docs/tags/edit/tag-aliases/adding-tag-aliases/). This can be done in your merge submission.
+Merges and deletions are hard to undo, and are usually [discussed first](/tags/generic-actions/merge.md#merging-sorted-tags). The question to ask is: does this tag have a unique and helpful meaning? If it does, keep it. If it doesn't, merging it into a similar tag is preferred over [deleting it](/tags/generic-actions/destroy.md#destroying-tags). A merge should leave the target with a consistent meaning: if including a tag would muddy that meaning, leave it separate. The merge form adds the merged tags' names [as aliases](/tags/details/aliases.md#adding-tag-aliases) for you: remove any that aren't useful.
+
