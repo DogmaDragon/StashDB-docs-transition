@@ -16,7 +16,7 @@ hide:
 
 #### Explanation
 
-Every submission to StashDB is approved or rejected by the votes of other editors. A YES vote says that you have checked the submitted information against its sources, and that the edit doesn't violate the guidelines. It isn't a thank-you, or a sign of trust in the editor who submitted it.
+Every submission to StashDB is accepted or rejected by the votes of other editors. A YES vote says that you have checked the submitted information against its sources, and that the edit doesn't violate the guidelines. It isn't a thank-you, or a sign of trust in the editor who submitted it.
 
 A NO vote without an explanation tells the submitter nothing: they can't fix a problem they don't understand, and other voters can't tell whether they agree with it. ABSTAIN is always a valid choice. If you can't check any of a submission, or aren't sure whether it follows the guidelines, leaving the vote to someone who can is better than guessing.
 
@@ -28,7 +28,7 @@ When you vote NO, leave a comment explaining what's wrong, preferably with a lin
 
 Vote on the edit, not on the editor who submitted it. Retaliatory voting, such as voting NO on someone's pending edits because they voted NO on yours, is an especially childish violation of the guidelines, and can cost you your [edit access](/moderation/enforcement.md#abuse-of-the-voting-system).
 
-See the FAQ for [how many votes approve or reject an edit](/faq/index.md#how-many-votes-approves-or-rejects-an-edit), and for [what the ABSTAIN vote does](/faq/index.md#what-does-the-abstain-vote-do).
+See the FAQ for [how many votes it takes to accept or reject an edit](/faq/index.md#how-many-votes-does-it-take-to-accept-or-reject-an-edit), and for [what the ABSTAIN vote does](/faq/index.md#what-does-the-abstain-vote-do).
 
 ## Edit Comments
 
@@ -194,7 +194,7 @@ Repeatedly submitting low effort edits is a [repeated violation of the guideline
 
 {==
 
-**Only ask for votes on your own edit when it is blocking other edits that you can't submit until it's approved.**
+**Only ask for votes on your own edit when it is blocking other edits that you can't submit until it's accepted.**
 
 ==}
 

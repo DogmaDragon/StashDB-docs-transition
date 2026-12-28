@@ -10,45 +10,39 @@ hide:
 
 ### What is StashDB?
 
-StashDB.org is our shared public instance of the Stash-Box software. It hosts information about a wide variety of scenes, studios, and performers that can be easily pulled into your own installation of Stash. It does not host any video files or link to any unofficial downloads.
+StashDB.org is the shared public instance of Stash-Box, the metadata database software built for Stash. It holds information about scenes, performers, studios and tags that you can pull into your own installation of Stash. It does not host any video files, or link to anywhere they can be downloaded.
 
-Very few users will have reason to host or install a Stash-Box instance themselves, so if you're confused by the terminology just focus on [linking StashDB to your local installation of Stash](LINKZ/accessing-stash-boxes/). Detailed instructions for connecting to StashDB can be found in the pinned messages of our **#stashdb-invites** channel on [Discord](LINKZ/joining-discord-and-matrix/).
+Very few users will ever need to host a Stash-Box of their own. If the terminology is confusing, just focus on [connecting StashDB to Stash](/getting-started/accessing-stashdb.md#connecting-to-stash). Other public Stash-Boxes are listed in [Accessing Stash-Boxes](/guides/accessing-stash-boxes.md).
 
-### What makes StashDB better?
+### What is the goal of StashDB?
 
-Full integration with Stash and improved scene matching using various fingerprints (pHashes)
+StashDB's goal is to give Stash users accurate metadata to organize their collections with. Stash, Stash-Box and StashDB are all part of the same project, so pulling information from StashDB into Stash is easier and more versatile than from other sources, and thanks to [perceptual hashes](#whats-a-phash), your files will often match a scene on StashDB even when they aren't identical to anyone else's copy.
 
-StashDB is not the only source of much of its metadata. When filling out information in Stash, you will likely use multiple sources to cover various parts of your collection. Stash has a helpful [repository of scrapers](https://github.com/stashapp/CommunityScrapers){:target="_blank"} to assist with that. Each source will have its own strengths and weaknesses, just like StashDB. However, the main advantages of using StashDB over similar databases are:
+StashDB puts accuracy and quality ahead of speed. Other databases aim to cover as much as possible, and fill themselves with automated scrapers. StashDB is deliberately built on manual edits, made by a community of contributors: every edit has to [name its sources](/edits/index.md#edit-comments), and stays open to [votes](/edits/index.md#voting) from other editors before it's applied.
 
-1. **Full continuing integration with Stash.** Stash, Stash-Box, and StashDB are all part of the same shared project. They all enjoy the benefits of parallel development, always keeping each other in mind when creating or updating new features. Updating info in Stash from StashDB should be easier and more versatile than using other sources, just as updating StashDB from within Stash should become more convenient as well.
-
-2. **The ability to match your files with scene entries on StashDB using hashes/fingerprints alone.** With the inclusion of [perceptual hashes](LINKZ/whats-a-phash/), even files of differing resolutions, encodes, or download sources will often be similar enough to still match with StashDB. In other words, your files and their hashes don't have to be exact matches with the fingerprints on StashDB. Stash will be able to find matches as long as your video _looks just similar enough_ to somebody else's fingerprint submission. This level of fuzzy matching makes our system much more reliable, flexible, and versatile than alternative approaches.
+That makes StashDB slower to grow, and that is intended. If you aren't interested in contributing that way, StashDB isn't for you, and your energy is better spent on other projects.
 
 ### What's a pHash?
 
-Perceptual hashes are generated from what a video looks like, allowing for more reliable scene matching with StashDB.
+A [perceptual hash](https://hackerfactor.com/blog/index.php%3F/archives/432-Looks-Like-It.html){:target="_blank"} (pHash) is a fingerprint generated from what a video looks like, rather than from the exact bytes of its file. Your file doesn't have to match anyone else's exactly: as long as it _looks_ similar enough to a fingerprint someone has submitted, Stash can match it to the scene on StashDB. In Stash, pHashes are also used by the "Scene duplicate checker" in the "Tools" tab of the Settings page.
 
-[Perceptual hashes](https://hackerfactor.com/blog/index.php%3F/archives/432-Looks-Like-It.html){:target="_blank"} (pHashes) are one of the main reasons why we [recommend using StashDB]({{ site.baseurl }}/docs/faq_getting-started/stashdb/what-makes-stashdb-better/) with Stash. pHashes are used to match your video files with scene entries on StashDB. Even files of differing resolutions, encodes, or download sources will often be similar enough to still match with StashDB. In other words, your files and their hashes don't have to be exact matches with the fingerprints on StashDB. Stash will be able to find matches as long as your video _looks just similar enough_ to somebody else's fingerprint submission. This level of fuzzy matching makes our system much more reliable, flexible, and versatile than alternative approaches. pHashes can also be used in Stash to detect duplicate files in your library, using the "Scene Duplicate Checker" in the "Tools" tab of the Settings page.
+pHashes still match when a video has a different resolution or encoding, or even a small watermark, but a different duration easily throws them off: a trimmed intro or an added outro is often enough. They are also less reliable for very short videos, and for static ones where little changes on screen, such as a single performer talking to the camera, which can match other videos that look alike.
 
-pHashes are not generated in Stash by default, so you will need to create them yourself. They may be generated during a Scan by activating the switch next to "Generate perceptual hashes" or through the Generate task (in the "Tasks" tab of the Settings page or the "Generate..." option with individual scenes selected) next to "Perceptual hashes (for deduplication)". These may be submitted to existing scenes on StashDB along with other fingerprints using the [Scene Tagger]({{ site.baseurl }}/docs/faq_getting-started/stashdb/using-stashdb/) and will be included automatically when [submitting new scenes via draft]({{ site.baseurl }}/docs/faq_getting-started/stashdb/using-stashdb/).
+Stash doesn't generate pHashes by default. Turn on "Generate video perceptual hashes" when you scan, or run the "Generate" task with "Video perceptual hashes" selected. Your pHashes are submitted along with your other fingerprints when you match scenes in the Scene Tagger, and are included automatically when you [submit a draft](/guides/submitting-drafts.md).
 
 ### What's a StashID?
 
-Unique ID for entries in StashDB, found at the end of URLs and saved to Stash after a match.
-
-A StashID is the unique identifier for an entry on StashDB. It can be found in the URL of a scene/performer/studio entry as the string of seemingly random numbers and letters at the end. StashIDs can be saved to your own scenes, performers, and studios in Stash when using the [Tagger view or Identify function]({{ site.baseurl }}/docs/faq_getting-started/stashdb/using-stashdb/) as well as a Stash-Box scraper. This links your local entries in Stash to their match on StashDB for future reference and scrapes.
-
-As there is no Studio Tagger or studio scraper support, the Scene Tagger view is currently the only way to attach a StashID to a locally saved studio. The Tagger will give you several options to choose from when it doesn't find a studio's StashID saved anywhere locally. From left to right, you can create a new studio with the suggested name and StashID (no other details are saved at this time), skip the studio field entirely, or attach the StashID to a studio you've already created. This last option will be selected automatically if a studio's primary name or an alias exactly match the name of the suggested studio on StashDB. Be sure to click the floppy disk icon to save your selected action, creating the new studio or attaching the StashID.
+A StashID is the unique identifier of an entry on StashDB, the string of numbers and letters at the end of its URL. When you match a scene, performer, studio or tag in Stash's Tagger, or with the Identify task or a Stash-Box scraper, its StashID is saved to the entry in Stash. This links your entry to StashDB for future matches and scrapes, even if you rename it.
 
 ### Where do I report mis-matched fingerprints?
 
-Not everything can be fixed directly from StashDB's UI. For these exceptions, we have a spreadsheet hosted on Google Sheets to log corrections until they can be handled at a later date. There are several pages in the backlog, so make sure you find the correct one. Its most common use right now is to log incorrect fingerprints.
+If the only wrong fingerprints on a scene are ones you submitted, remove them yourself: open the scene's "Fingerprints" tab on StashDB, and click the check mark next to the submission count of each one.
 
-[Our backlog spreadsheet can be found here.](https://docs.google.com/spreadsheets/u/0/d/1eiOC-wbqbaK8Zp32hjF8YmaKql_aH-yeGLmvHP1oBKQ/edit){:target="_blank"}
+Anything else goes in our [backlog spreadsheet](https://docs.google.com/spreadsheets/u/0/d/1eiOC-wbqbaK8Zp32hjF8YmaKql_aH-yeGLmvHP1oBKQ/edit){:target="_blank"}, where we log corrections that can't be made from StashDB's UI until they can be handled. It has several pages, so make sure you find the right one.
 
-### Why do some images on StashDB appear broken?
+### Can I get a copy of the database?
 
-Be sure to disable your browser's ad-blocker for StashDB's domain, or add the domain to the allow/white list. StashDB does not host ads of any kind, but some image URLs will get false-flagged as advertisements and will fail to load. These images will appear to be broken on the webpage.
+No. StashDB is backed up, but the backups aren't public, and won't be made public any time soon. To use StashDB's information, [connect it to Stash](/getting-started/accessing-stashdb.md#connecting-to-stash).
 
 ---
 
@@ -56,60 +50,49 @@ Be sure to disable your browser's ad-blocker for StashDB's domain, or add the do
 
 ### How do I update my pending edit?
 
-{: .important }
-**You can update your own pending edit exactly once, otherwise you may need to cancel and resubmit.**
+Open the edit's own page by clicking its heading in the top left of the edit card, such as "Create Scene" or "Modify Performer". The "Update Edit" button at the bottom of the page opens the edit form as you submitted it. Make your changes, and leave an [edit comment](/edits/index.md#edit-comments) explaining them before you submit it again.
 
-You can update your own pending edits up to three times. After that, you may need to [cancel the edit](<>) before resubmitting it to the queue. [Cancelled edits cannot be revived](<>), so you may need to start over from the beginning.
+Each edit can only be updated a limited number of times, and the edit page shows how many updates you have left. Once they're used up, you'll have to [cancel the edit](#how-do-i-cancel-my-pending-edit) and submit a new one.
 
-The "Update Edit" button is only visible when viewing the page dedicated to an individual edit. It is not visible within the edit queue. To find it, click the heading in the top left of the edit card. It should say something like "Create Scene" or "Modify Performer". You should then see a blue "Update Edit" button at the bottom of the page. Clicking that button will take you to the edit form in the same state as the current submission. Just remember to leave an additional [edit comment](LINKZ/faq_getting-started/edits/edit-comments/) explaining your new adjustments before clicking "Submit Edit" again.
+Updating an edit resets it: every YES and NO vote is changed to ABSTAIN, and its voting period starts over. By default, everyone who voted gets a notification asking them to review the changes and vote again.
 
-Updating your edit will reset all previously cast votes. This means all YES and NO votes will be changed to ABSTAIN. All previous voters will receive a notification within StashDB under default settings, prompting them to review the changes before voting again. The edit's minimum waiting period will also be reset.
-
-Please try to handle any necessary changes with as few updates as possible. Of course, taking the time to get an edit right the first time is even better. Every update slows down the edit queue, especially if you've run out of updates and still need to make more changes. Also, please be aware that abusing the edit system in any way could result in the [removal of edit access](LINKZ/faq_getting-started/edits/moderation-enforcement/#abuse-of-the-edit-system-1). This includes excessive and unnecessary updates.
+Every update slows down the edit queue, so make your changes in as few updates as you can, or better still, get the edit right the first time. Excessive and unnecessary updates are an [abuse of the edit system](/moderation/enforcement.md#abuse-of-the-edit-system_1).
 
 ### How do I cancel my pending edit?
 
-In some situations, you may want to cancel your own pending edit. Perhaps you've already used your [last update](LINKZ/faq_getting-started/edits/updating-edits/) and realize it still needs more work. Maybe it's collected several NO votes and you just don't want an additional rejection on your [User](LINKZ/faq_getting-started/user/) page.
+You might want to cancel your edit when it needs more changes than you have updates left, or when it has collected NO votes and you'd rather not have it rejected.
 
-The "Cancel Edit" button is only visible when viewing the page dedicated to an individual edit. It is not visible within the edit queue. To find it, click the heading in the top left of the edit card. It should say something like "Create Scene" or "Modify Performer". You should then see a red "Cancel Edit" button at the bottom of the page.
+Open the edit's own page by clicking its heading in the top left of the edit card, and click the red "Cancel Edit" button at the bottom of the page.
 
-Take care when cancelling your edit because it [cannot be undone](<>). If you wish to revive a cancelled edit, you'll need to start from the beginning to recreate it from scratch.
-
-<!--
-### Can I revive a cancelled or rejected edit?
--->
+Cancelling can't be undone, and a cancelled or rejected edit can't be revived: to try again, you'll have to submit a new edit from scratch.
 
 ### When can I vote on somebody else's edits?
 
-Voting rights will be granted automatically once you have 10 submissions approved. You do not need to request voting access, the Stash-Box system handles it for you. You should see the VOTE role in your user profile after you've been granted permission.
+You get the VOTE role automatically once 10 of your edits have been accepted: you don't need to ask for it. Your user page shows your roles.
 
-All edit submissions to StashDB will be subject to approval by the votes of other contributors. All editors with voting access are encouraged to occasionally check the [edit queue](https://stashdb.org/edits){:target="_blank"} and spend a little time reviewing and voting on what's there. Voting on more edits than you submit helps reduce the backlog of pending edits, resulting in a smoother experience for everybody.
+Every edit on StashDB is accepted or rejected by the votes of other editors. If you can vote, check the [edit queue](https://stashdb.org/edits){:target="_blank"} now and then, and follow the [voting guideline](/edits/index.md#voting). Voting on more edits than you submit helps keep the queue moving for everybody.
 
-However, be aware that abusing the voting system in any way could result in the [removal of editing and voting privileges](/moderation/enforcement.md#abuse-of-the-voting-system_1). Click the hyperlink for examples of what may be considered abuse of the system.
+Abusing the voting system can cost you your edit access: see [what counts as abuse](/moderation/enforcement.md#abuse-of-the-voting-system_1). Only [ask for votes](/edits/index.md#asking-for-votes) on your own edit in the situations the guideline allows.
 
-[Asking for votes on Discord](LINKZ/faq_getting-started/edits/asking-for-votes/) in order to speed up the approval process is only recommended in specific situations.
+### How many votes does it take to accept or reject an edit?
 
-### How many votes approves or rejects an edit?
+That depends on whether the edit is destructive. Destructive edits are mostly merges and destroys.
 
-Different voting thresholds apply to destructive vs. non-destructive edits.
+A _**non-destructive**_ edit is accepted as soon as it has three YES votes and no NO votes, and rejected as soon as it has three NO votes and no YES votes. Otherwise it stays open for the full voting period of 7 days, and is accepted at the end if it has at least as many YES votes as NO votes.
 
-Edits considered _**non-destructive**_ may be approved immediately if they receive three unanimous YES votes. They may also be rejected immediately with three unanimous NO votes. Waiting periods are only required when there are less than 3 votes or when the vote is non-unanimous. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be _**approved**_ at the end of the waiting period for non-destructive edits.
+A _**destructive**_ edit always stays open for a minimum period, whatever the votes. With three YES votes and no NO votes, or the reverse, it closes after 3 days. Otherwise it stays open for the full 7 days, and is only accepted if it has more YES votes than NO votes: a tie rejects it.
 
-_**Destructive edits**_ (Merge and Destroy requests, mostly) always require a minimum waiting period to pass before it is approved or rejected. This may be 3 days or 7 days, depending on the current vote total. Net totals of 0 votes will be _**rejected**_ for destructive edits.
+[Updating an edit](#how-do-i-update-my-pending-edit) resets its votes and starts its voting period over. Moderators can also approve an edit, which applies it straight away, whatever its votes.
 
-However, [updating an edit](<>) will reset the waiting period and the vote total. Please see the linked FAQ entry for more details.
-
-To check the status of a particular edit, let your cursor hover over "Voting closes in X days" in the top right corner of the edit card. It will show you — based on the current vote total — the exact date and time the voting period will end. It will also say whether the edit will be rejected or approved with the current vote total.
+To check where an edit stands, hover over "Voting closes in…" in the top right corner of the edit card. It shows when voting closes, and whether the edit will pass or fail if no other votes are cast.
 
 ### What does the ABSTAIN vote do?
 
-The ABSTAIN option is offered as an alternative to voting YES or NO on an edit. Originally it was used to remove a YES or NO vote for when you've made a mistake or changed your mind. It does not affect the edit's vote total.
+ABSTAIN doesn't count towards an edit's vote total. Use it when you can't check any of the information in an edit, or to take back a YES or NO vote you've changed your mind about.
 
-The ABSTAIN vote does affect the edit queue's "Voted" filter, presented as a dropdown menu at the top of the page. Some editors like to use the "Not Yet Voted" option to maintain a clean list of pending edits, voting ABSTAIN to hide submissions they have no intention of upvoting or downvoting. Others will use the same filter to only view ABSTAIN votes, saving edits to review later as they work through the queue.
+It does count for the edit queue's "Voted" filter. The queue only shows edits you haven't voted on by default, so voting ABSTAIN hides an edit you don't intend to vote on. The "Abstain" option shows them all again, which some editors use to save edits for later.
 
-However, be aware that any edit you've voted ABSTAIN on will start triggering notifications under default settings after every update or comment it receives. This could be useful if you'd like to watch an edit before voting YES or NO, but it could also result in a lot of unwanted notifications if you only want to hide them using the "Not Yet Voted" filter.
-
-Finally, any previous YES or NO votes on an [updated edit](<>) will be reverted to ABSTAIN. This is used to reset the vote total after a pending edit is changed. By default, this will also trigger a notification within StashDB, prompting voters to review the changes before voting again.
+Voting ABSTAIN also subscribes you to the edit: by default, you get a notification for every comment and update it receives. That's useful if you'd like to follow an edit before voting on it, but it can mean a lot of notifications if you only use ABSTAIN to hide edits.
 
 ### Why are guidelines written that way?
 

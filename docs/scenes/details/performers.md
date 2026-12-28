@@ -33,7 +33,7 @@ Recording the role a performer has in a scene is a planned future feature for St
 
 #### Guidance
 
-If a performer does not have an entry on StashDB yet, create the performer first and wait until that edit has been approved, then submit the scene with every performer included. Do not submit the scene while the performer is still pending review.
+If a performer does not have an entry on StashDB yet, create the performer first and wait until that edit has been accepted, then submit the scene with every performer included. Do not submit the scene while the performer is still pending review.
 
 A performer can only be left out when there is not enough information to create a profile for them, for example a male performer who never appears on camera, or a performer whose face is never shown and who has no other identifiable traits. As soon as there is something to build a profile on, such as a performer page on the studio's website or an entry in a database like IAFD, the performer should be created and added. Note in your edit comment which performers were left out and why.
 

@@ -15,7 +15,7 @@ docs/faq_getting-started/edits:
         losing-edit-access: moderation/enforcement.md
         updating-edits: faq/index.md#how-do-i-update-my-pending-edit
         cancelling-edits: faq/index.md#how-do-i-cancel-my-pending-edit
-        voting: faq/index.md#how-many-votes-approves-or-rejects-an-edit
+        voting: faq/index.md#how-many-votes-does-it-take-to-accept-or-reject-an-edit
         asking-for-votes: edits/index.md#asking-for-votes
         edit-comments: edits/index.md#edit-comments
         low-effort-submissions: edits/index.md#low-effort-submissions
@@ -42,7 +42,7 @@ docs/faq_getting-started/edits/moderation-enforcement:
 docs/faq_getting-started/edits/updating-edits:
     to: faq/index.md#how-do-i-update-my-pending-edit
 docs/faq_getting-started/edits/voting:
-    to: faq/index.md#how-many-votes-approves-or-rejects-an-edit
+    to: faq/index.md#how-many-votes-does-it-take-to-accept-or-reject-an-edit
 docs/faq_getting-started/performers:
     to: faq/index.md#performers
     anchors:
@@ -76,19 +76,19 @@ docs/faq_getting-started/stashdb:
         contributing-to-stashdb: getting-started/editing-stashdb.md
         joining-discord-and-matrix: guides/joining-discourse-and-discord.md
         what-is-stashdb: faq/index.md#what-is-stashdb
-        what-makes-stashdb-better: faq/index.md#what-makes-stashdb-better
+        what-makes-stashdb-better: faq/index.md#what-is-the-goal-of-stashdb
         whats-a-phash: faq/index.md#whats-a-phash
         whats-a-stashid: faq/index.md#whats-a-stashid
         unconfirmed-guidelines: faq/index.md#why-are-guidelines-written-that-way
         guideline-proposals: guides/guideline-proposals.md
         backlog-spreadsheet: faq/index.md#where-do-i-report-mis-matched-fingerprints
-        ad-blockers: faq/index.md#why-do-some-images-on-stashdb-appear-broken
+        ad-blockers: faq/index.md#the-basics
 docs/faq_getting-started/stashdb/accessing-stash-boxes:
     to: guides/accessing-stash-boxes.md
 docs/faq_getting-started/stashdb/accessing-stashdb:
     to: getting-started/accessing-stashdb.md
 docs/faq_getting-started/stashdb/ad-blockers:
-    to: faq/index.md#why-do-some-images-on-stashdb-appear-broken
+    to: faq/index.md#the-basics
 docs/faq_getting-started/stashdb/backlog-spreadsheet:
     to: faq/index.md#where-do-i-report-mis-matched-fingerprints
 docs/faq_getting-started/stashdb/contributing-to-stashdb:
@@ -104,7 +104,7 @@ docs/faq_getting-started/stashdb/using-stashdb:
 docs/faq_getting-started/stashdb/what-is-stashdb:
     to: faq/index.md#what-is-stashdb
 docs/faq_getting-started/stashdb/what-makes-stashdb-better:
-    to: faq/index.md#what-makes-stashdb-better
+    to: faq/index.md#what-is-the-goal-of-stashdb
 docs/faq_getting-started/stashdb/whats-a-phash:
     to: faq/index.md#whats-a-phash
 docs/faq_getting-started/stashdb/whats-a-stashid:
