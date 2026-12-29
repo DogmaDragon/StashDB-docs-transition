@@ -96,47 +96,45 @@ Voting ABSTAIN also subscribes you to the edit: by default, you get a notificati
 
 ### Why are guidelines written that way?
 
-Each guideline is broken down into the following sections:
+Each guideline is split into the same three sections.
 
 #### Guideline
 
 {==
 
-**A single sentence containing a brief explanation.**
+**A single sentence that summarizes the guideline.**
 
 ==}
 
-The short statements highlighted in blue represent the official guideline itself. Admins may reword a guideline to make it clearer, but changing what it means requires an [official approval process](LINKZ).
+The highlighted sentence is the guideline itself. Admins may reword it to make it clearer, but changing what it means requires a [guideline proposal](/guides/guideline-proposals.md).
 
 #### Explanation
 
-These sections represent an overview of the most important information relating to the subject. They define terms, address important considerations, and describe the intent behind each guideline. We try to keep these summaries brief, saving many specifics for the following section, but some guidelines are more complex and require more explanation.
+The explanation covers the most important information about the subject: it defines terms, raises important considerations, and describes the intent behind the guideline. We keep it brief where we can, and save the specifics for the guidance.
 
-Explanations are all reviewed (and usually written) by StashDB admins, but changes do not require an official approval process. The language here may be modified at any time to improve clarity or reflect changes in the codebase, shared consensus, moderation practices, etc.
-
-Any notable exceptions will be called out in an orange box at the bottom of this section. Typically these link to a different guideline that takes precedence in certain situations, like this:
+Notable exceptions are listed in an orange box at the end of the explanation, usually linking to the guideline that takes precedence in that situation:
 
 !!! warning "Exceptions"
 
-    - [This scenario]() follows a different set of rules, please see the linked guideline for more details
+    - **This scenario** follows a different set of rules: see the linked guideline
 
 #### Guidance
 
-These final sections provide more in-depth advice on how to interpret, apply, and enforce each guideline. They are often the longest section as well, serving as mini-guides that may include tips and tricks, descriptions of specific edge-cases, or walkthroughs of a suggested workflow.
+The guidance gives more detailed advice on how to interpret and apply the guideline, and is often the longest section. It may include tips, edge cases, or a suggested workflow.
 
-Just like explanations, guides are all reviewed (and usually written) by StashDB admins, but changes do not require an official approval process.
-
-Often examples will be listed in a gray box at the bottom of the section, like this:
+Examples are listed in a gray box at the end of the guidance:
 
 !!! quote "Examples"
 
-    :white_check_mark: **[Correct Example]()**
-    :   - *Brief explanation of why it's correct*
-        - *Correct examples usually link to a real-world example whenever possible*
+    :white_check_mark: **Correct example**
+    :   - *Why it's correct*
+        - *Correct examples link to a real entry whenever possible*
 
-    :x: **`Incorrect Example`**
-    :   - *Brief explanation of why it's incorrect*
-        - *Incorrect examples are usually unlinked variations of the good example above it*
+    :x: **`Incorrect example`**
+    :   - *Why it's incorrect*
+        - *Incorrect examples are usually unlinked variations of the correct example above them*
+
+Explanations and guidance are reviewed, and usually written, by StashDB admins. Unlike the guideline itself, they can be changed without a proposal, to make them clearer or to keep up with changes to stash-box, community consensus or moderation practice.
 
 ### Which sources can I trust?
 
@@ -146,10 +144,10 @@ Secondary and tertiary sources, such as databases and other sites that collect t
 
 - **Databases curated by a small group of experienced contributors**, such as [IAFD](https://www.iafd.com/){:target="_blank"} and [Indexxx](https://www.indexxx.com/){:target="_blank"}, have a good reputation and are often used. [Data18](https://www.data18.com/){:target="_blank"} is also useful, but less reliable than these.
 - **Sites that anyone can edit with little oversight**, such as FreeOnes and Babepedia, have far more contributors with lower standards for accuracy, and should be treated with suspicion.
-- **Sites populated by automated scrapers** can cover a huge amount of content very quickly, but mistakes slip through because nobody reviews them. [ThePornDB](/guides/accessing-stash-boxes.md#theporndb) takes this approach, so its metadata is less reliable as a source for StashDB. If you're submitting metadata that you've sourced from ThePornDB we ask that you scrape it using a Community scraper first to ensure that the metadata matches our standards.
+- **Sites populated by automated scrapers** can cover a huge amount of content very quickly, but mistakes slip through because of the burden of reviewing them. [ThePornDB](/guides/accessing-stash-boxes.md#theporndb) takes this approach, so it is less reliable as a source for StashDB. If you find a scene there, scrape it from the studio's site with a [community scraper](https://github.com/stashapp/CommunityScrapers){:target="_blank"} instead, so its metadata meets our standards.
 - **Sites that offer pirated content**, through magnet links or otherwise, are never acceptable as a source.
 
-This is the reason StashDB works the way it does: every submission is reviewed and voted on by other editors before it is added to the database. Whatever your source, say where your information came from in the [edit comment](/edits/index.md#edit-comments), so that voters can check it.
+Whatever your source, name it in the [edit comment](/edits/index.md#edit-comments), so that voters can check it.
 
 ### Can I link to piracy sites?
 
@@ -157,7 +155,7 @@ No. StashDB catalogues content that was published by its rightful owners, and do
 
 This covers sites that host or link to pirated videos, such as tube sites with stolen uploads, file hosts, torrent trackers and sites offering magnet links. It also covers databases that offer downloads alongside their metadata, such as JAV Library and JAV Guru.
 
-Piracy sites are not acceptable as a source either. If a piracy site is the only place you can find some metadata, find an official source before submitting it. Edits that link to piracy sites will be rejected, and repeat offenders will face [moderation action](/moderation/enforcement.md).
+Piracy sites are not acceptable as a source either. If a piracy site is the only place you can find some metadata, find an official source before submitting it. Edits that link to piracy sites will be rejected, and repeat offenders can lose their [edit access](/moderation/enforcement.md).
 
 ### Where can I find out how to handle a specific studio?
 
@@ -230,4 +228,3 @@ A tag with a [category](/tags/details/category.md#assigning-tag-categories) and 
 **Merging or deleting a tag changes every scene it's on, so keep a tag whenever there's doubt.**
 
 Merges and deletions are hard to undo, and are usually [discussed first](/tags/generic-actions/merge.md#merging-sorted-tags). The question to ask is: does this tag have a unique and helpful meaning? If it does, keep it. If it doesn't, merging it into a similar tag is preferred over [deleting it](/tags/generic-actions/destroy.md#destroying-tags). A merge should leave the target with a consistent meaning: if including a tag would muddy that meaning, leave it separate. The merge form adds the merged tags' names [as aliases](/tags/details/aliases.md#adding-tag-aliases) for you: remove any that aren't useful.
-
