@@ -56,13 +56,13 @@ docs/faq_getting-started/performers/image-sort-order:
 docs/faq_getting-started/performers/performer-edit-comments:
     to: edits/index.md#edit-comments
 docs/faq_getting-started/scenes:
-    to: faq/index.md#scenes
+    to: scenes/index.md
     anchors:
         duplicate-scenes: scenes/generic-actions/create.md#duplicate-scenes
-        check-performers: faq/index.md#check-performers
+        check-performers: scenes/details/performers.md#missing-performers
         scene-edit-comments: edits/index.md#edit-comments
 docs/faq_getting-started/scenes/check-performers:
-    to: faq/index.md#check-performers
+    to: scenes/details/performers.md#missing-performers
 docs/faq_getting-started/scenes/duplicate-scenes:
     to: scenes/generic-actions/create.md#duplicate-scenes
 docs/faq_getting-started/scenes/scene-edit-comments:

@@ -167,33 +167,15 @@ Some studios structure their metadata in ways that need extra explanation, such 
 
 ### I found a profile containing scenes from multiple performers with the same name. What should I do?
 
-Many performer entries are considered "ambiguous", with multiple performers sharing the same entry on StashDB. This happens most often to single names with no last name or initial, for example "Anna" or "Tony". Currently, the only way to handle these is to reassign the performer on every scene individually which can be tedious and time-consuming. This also often requires the creation of multiple performer entries that do not exist separately yet, which slows down the process even more.
+Entries like these are called ambiguous: several performers share one entry on StashDB. Most are single names without a disambiguation, such as "Anna" or "Tony", left over from the data StashDB was originally seeded with.
 
-There have been proposals to split these problem entries into multiple performers by studio/network to speed up the process with simple merges, but this method is not possible yet.
+stash-box has no way to split an entry, so the scenes have to be sorted out one at a time. For each scene, find or [create](/performers/generic-actions/create.md) the right performer, with a [disambiguation](/performers/personal-information/disambiguation.md#disambiguating-single-names), and replace the ambiguous entry on the scene with them. Never merge an ambiguous entry into a performer, since it would bring everyone else's scenes along. See [Ambiguous Performers](/scenes/details/performers.md#ambiguous-performers) for adding performers to scenes.
 
 ### How does StashDB decide the order of performer images? Is there a way to manually rearrange them?
 
 Images are ranked by their [labels](/performers/images.md#performer-image-labels). StashDB's admins set a default order, which puts headshots first, and every user can set their own order in their StashDB account settings. That order is used everywhere you are signed in, including when Stash scrapes a performer with your API key, so the first image Stash imports is the one you prefer.
 
 Images without a label for the type you prefer are ranked after those with one. Images that are otherwise equal are sorted by whether a moderator has reviewed their labels, then by their date, newest first, and finally by shape, with vertical images before horizontal ones.
-
----
-
-## Scenes
-
-### Duplicate Scenes
-
-{: .important }
-**Search using keywords, filters, and pHashes.**
-
-Before submitting a scene to StashDB, always check for duplicates first. Duplicates will [likely be rejected or removed]({{ site.baseurl }}/docs/scenes/create/duplicate-scenes/). If you couldn't find a match through Stash's [Scene Tagger]({{ site.baseurl }}/docs/faq_getting-started/stashdb/using-stashdb/), the easiest way to check is to rely on [pHash]({{ site.baseurl }}/docs/faq_getting-started/stashdb/whats-a-phash/) detection when [submitting a draft]({{ site.baseurl }}/docs/faq_getting-started/stashdb/using-stashdb/) to StashDB. Your draft edit will have a warning sign (⚠) at the top if your pHash matches existing scenes in the database. These are not always duplicate scenes and may be due to someone [submitting incorrect fingerprints]({{ site.baseurl }}/docs/faq_getting-started/stashdb/backlog-spreadsheet/). Duplicates may also be found by searching for the title on StashDB or by filtering by studio on a performer's page. Also be aware that even if your scene isn't on StashDB yet, someone could have a pending edit to create the same scene. Best way to check for this is to click the favorite star (⭐) on the relevant studio or performer in your submission and [filter for favorites in pending scene creations](https://stashdb.org/edits?favorite=true&operation=create&status=pending&type=scene){:target="_blank"} on the Edits page.
-
-### Check Performers
-
-{: .important }
-**Find missing performers and avoid ambiguous entries.**
-
-When submitting a new scene, make sure that you are not [missing any performers]({{ site.baseurl }}/docs/scenes/edit/scene-performers/missing-performers/). If they are listed on the studio page, in the title, or in the description, you will be expected to include them in your submission. Also make sure that none of your included performers link to [ambiguous performer entries]({{ site.baseurl }}/docs/faq_getting-started/performers/ambiguous-performers/). These are most often single-name performers with nothing in their disambiguation field. Both of these may put your scene creation at risk of being rejected.
 
 ---
 

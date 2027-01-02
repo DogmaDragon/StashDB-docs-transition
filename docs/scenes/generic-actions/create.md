@@ -63,7 +63,11 @@ When removing a duplicate, keep the entry with the most unique fingerprints and 
 
 Accidental duplicates usually happen when a studio offers the same scene in several resolutions or languages with different intros or outros. The files then have different durations and their pHashes do not match, so someone creates a second entry instead of matching the first. To fix this, submit a deletion for the entry with fewer fingerprints and link the entry you are keeping in the edit comment.
 
-To avoid creating one, check whether the scene already exists before submitting it, for example by filtering the performer's scenes by the studio or its network.
+To avoid creating one, check whether the scene already exists before submitting it: search StashDB for its title, and filter the performers' scenes by the studio or its network. When you create a scene, the form warns you about existing scenes and pending edits with the same title and studio, or with the same fingerprints as your [draft](/guides/submitting-drafts.md).
+
+A fingerprint match isn't always a duplicate. Someone may have [submitted the wrong fingerprints](/faq/index.md#where-do-i-report-mis-matched-fingerprints) to a scene, and [pHashes](/faq/index.md#whats-a-phash) of very short or very static videos can match videos that only look alike, so compare the scenes before you decide.
+
+The warning only catches pending edits with the same title and studio. To find other pending scenes from the same studio or performer, mark them as favorites with the star on their page, then [filter the edit queue for favorites](https://stashdb.org/edits?favorite=true&operation=create&status=pending&type=scene){:target="_blank"}.
 
 ## Remasters, Redistributions, and Re-Releases
 
